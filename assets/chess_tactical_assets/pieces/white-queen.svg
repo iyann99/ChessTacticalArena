@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="white queen">
+  <defs>
+    <linearGradient id="white-queen-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4E9CC"/>
+      <stop offset="0.58" stop-color="#C5A96C"/>
+      <stop offset="1" stop-color="#F4E9CC"/>
+    </linearGradient>
+    <filter id="white-queen-sh" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+      <feOffset dy="2"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .white-queen-body{fill:url(#white-queen-metal);stroke:#725B36;stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round}
+    .white-queen-detail{fill:none;stroke:#A8864B;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .white-queen-eye{fill:#3E3527;stroke:#725B36;stroke-width:1.5}
+    .white-queen-crown{fill:#C5A96C;stroke:#725B36;stroke-width:2.5}
+  </style>
+  <g class="halo" fill="#141A28" stroke="#141A28" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" opacity=".6"><path d="M28 37l17 12 8-22 11 17 11-17 8 22 17-12-9 48H37z"/><path d="M39 87h50l9 20H30zM24 108h80v10H24z"/></g>
+  <g class="white-queen-body" filter="url(#white-queen-sh)">
+      <path d="M28 37l17 12 8-22 11 17 11-17 8 22 17-12-9 48H37z"/>
+      <path d="M39 87h50l9 20H30zM24 108h80v10H24z"/>
+      <path class="white-queen-detail" d="M43 57h42M47 72h34M46 96h36"/>
+      <circle class="white-queen-crown" cx="28" cy="32" r="6"/><circle class="white-queen-crown" cx="64" cy="20" r="6"/><circle class="white-queen-crown" cx="100" cy="32" r="6"/>
+    </g>
+</svg>

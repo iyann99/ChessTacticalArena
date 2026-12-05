@@ -1,0 +1,74 @@
+{
+  "avatars": [
+    {
+      "id": 1,
+      "key": "recruit",
+      "name": "Prajurit Baru",
+      "persona": "cheerful",
+      "file": "avatars/avatar-01-recruit.svg"
+    },
+    {
+      "id": 2,
+      "key": "captain",
+      "name": "Kapten Ksatria",
+      "persona": "calm",
+      "file": "avatars/avatar-02-captain.svg"
+    },
+    {
+      "id": 3,
+      "key": "rogue",
+      "name": "Bayangan",
+      "persona": "shy",
+      "file": "avatars/avatar-03-rogue.svg"
+    },
+    {
+      "id": 4,
+      "key": "noble",
+      "name": "Bangsawan",
+      "persona": "arrogant",
+      "file": "avatars/avatar-04-noble.svg"
+    },
+    {
+      "id": 5,
+      "key": "berserker",
+      "name": "Pemburu Tanduk",
+      "persona": "arrogant",
+      "file": "avatars/avatar-05-berserker.svg"
+    },
+    {
+      "id": 6,
+      "key": "mage",
+      "name": "Penyihir",
+      "persona": "calm",
+      "file": "avatars/avatar-06-mage.svg"
+    },
+    {
+      "id": 7,
+      "key": "cleric",
+      "name": "Pendeta",
+      "persona": "cheerful",
+      "file": "avatars/avatar-07-cleric.svg"
+    },
+    {
+      "id": 8,
+      "key": "assassin",
+      "name": "Si Topeng",
+      "persona": "shy",
+      "file": "avatars/avatar-08-assassin.svg"
+    },
+    {
+      "id": 9,
+      "key": "strategist",
+      "name": "Ahli Strategi",
+      "persona": "calm",
+      "file": "avatars/avatar-09-strategist.svg"
+    },
+    {
+      "id": 10,
+      "key": "darklord",
+      "name": "Raja Kegelapan",
+      "persona": "menace",
+      "file": "avatars/avatar-10-darklord.svg"
+    }
+  ]
+}

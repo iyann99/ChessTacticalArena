@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="black black knight">
+  <defs>
+    <linearGradient id="black-knight-black-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#242B38"/>
+      <stop offset="0.58" stop-color="#687487"/>
+      <stop offset="1" stop-color="#242B38"/>
+    </linearGradient>
+    <filter id="black-knight-black-sh" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+      <feOffset dy="2"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .black-knight-black-body{fill:url(#black-knight-black-metal);stroke:#0B1019;stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round}
+    .black-knight-black-detail{fill:none;stroke:#A8B4C7;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .black-knight-black-eye{fill:#F0DCA8;stroke:#0B1019;stroke-width:1.5}
+    .black-knight-black-crown{fill:#687487;stroke:#0B1019;stroke-width:2.5}
+  </style>
+  <ellipse cx="64" cy="116" rx="58" ry="10" fill="#C0392B" opacity=".65"/>
+  <path d="M46 44C20 54 10 88 14 114L54 110 58 62z" fill="#8E2B2B" stroke="#4A1515" stroke-width="3" stroke-linejoin="round"/><path d="M26 64l-12 -8 4 14zM20 84l-14 -2 8 12z" fill="#8E2B2B" stroke="#4A1515" stroke-width="2.5" stroke-linejoin="round"/>
+  <g class="halo" fill="#E6EDF8" stroke="#E6EDF8" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" opacity=".62"><path d="M29 111h70v9H29zM35 108l7-19 7-12-9-12 4-23 18-23 9 14 22 10 8 17-9 13 5 35z"/><path d="M56 48l-7-19 15-11 8 20-7 10z"/></g>
+  <g class="black-knight-black-body" filter="url(#black-knight-black-sh)">
+      <path d="M29 111h70v9H29zM35 108l7-19 7-12-9-12 4-23 18-23 9 14 22 10 8 17-9 13 5 35z"/>
+      <path d="M56 48l-7-19 15-11 8 20-7 10z"/>
+      <path class="black-knight-black-detail" d="M61 48l8 1M49 75l25 1M48 91h37"/>
+      <circle class="black-knight-black-eye" cx="74" cy="43" r="3.5"/>
+    </g>
+<g transform="translate(108 104)"><circle r="13" fill="#10161F" stroke="#C0392B" stroke-width="3"/><g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="scale(.85)"><path d="M0 -8L7 0 0 8-7 0z" fill="#C0392B" stroke="none"/></g></g>
+</svg>

@@ -1,0 +1,44 @@
+{
+  "format": [
+    "ogg",
+    "mp3"
+  ],
+  "sfx": [
+    "area",
+    "buff",
+    "chat_pop",
+    "cooldown_ready",
+    "crit",
+    "dash",
+    "debuff",
+    "deselect",
+    "heal",
+    "hit_heavy",
+    "hit_light",
+    "hook",
+    "invalid",
+    "kill",
+    "lose",
+    "move",
+    "projectile",
+    "promote",
+    "revive",
+    "select",
+    "shield",
+    "slash",
+    "sudden_death",
+    "teleport",
+    "trap",
+    "turn_start",
+    "ui_back",
+    "ui_click",
+    "wall",
+    "win"
+  ],
+  "bgm": [
+    "menu",
+    "match",
+    "boss"
+  ],
+  "note": "Procedurally synthesized placeholders. BGM files are seamless loops. Use ogg primarily and mp3 as fallback (Safari)."
+}

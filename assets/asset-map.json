@@ -1,0 +1,511 @@
+{
+ "note": "Path relatif dari root bundle. ID ability mengikuti GDD (B01-B17, S01-S25). fx merujuk id di chess-tactical-arena-fx/manifest.json, sfx merujuk nama file di chess-tactical-arena-audio/sfx/ (tanpa ekstensi).",
+ "abilities": {
+  "B01": {
+   "name": "Quick Slash",
+   "icon": "chess-tactical-skill-icons/skills/b01-quick-slash.svg",
+   "fx": [
+    "slash"
+   ],
+   "sfx": "slash"
+  },
+  "B02": {
+   "name": "Heavy Strike",
+   "icon": "chess-tactical-skill-icons/skills/b02-heavy-strike.svg",
+   "fx": [
+    "heavy_slash",
+    "impact"
+   ],
+   "sfx": "hit_heavy"
+  },
+  "B03": {
+   "name": "Energy Shot",
+   "icon": "chess-tactical-skill-icons/skills/b03-energy-shot.svg",
+   "fx": [
+    "energy_projectile",
+    "projectile_impact"
+   ],
+   "sfx": "projectile"
+  },
+  "B04": {
+   "name": "Dash",
+   "icon": "chess-tactical-skill-icons/skills/b04-dash.svg",
+   "fx": [
+    "dash_trail"
+   ],
+   "sfx": "dash"
+  },
+  "B05": {
+   "name": "Dash Strike",
+   "icon": "chess-tactical-skill-icons/skills/b05-dash-strike.svg",
+   "fx": [
+    "dash_trail",
+    "impact"
+   ],
+   "sfx": "dash"
+  },
+  "B06": {
+   "name": "Shockwave",
+   "icon": "chess-tactical-skill-icons/skills/b06-shockwave.svg",
+   "fx": [
+    "impact"
+   ],
+   "sfx": "area"
+  },
+  "B07": {
+   "name": "Guard",
+   "icon": "chess-tactical-skill-icons/skills/b07-guard.svg",
+   "fx": [
+    "shield_activate"
+   ],
+   "sfx": "shield"
+  },
+  "B08": {
+   "name": "Barrier",
+   "icon": "chess-tactical-skill-icons/skills/b08-barrier.svg",
+   "fx": [
+    "barrier_loop"
+   ],
+   "sfx": "shield"
+  },
+  "B09": {
+   "name": "Heal Pulse",
+   "icon": "chess-tactical-skill-icons/skills/b09-heal-pulse.svg",
+   "fx": [
+    "healing_pulse"
+   ],
+   "sfx": "heal"
+  },
+  "B10": {
+   "name": "Evade",
+   "icon": "chess-tactical-skill-icons/skills/b10-evade.svg",
+   "fx": [
+    "evade_ghost"
+   ],
+   "sfx": "dash"
+  },
+  "B11": {
+   "name": "Hook",
+   "icon": "chess-tactical-skill-icons/skills/b11-hook.svg",
+   "fx": [
+    "hook_chain"
+   ],
+   "sfx": "hook"
+  },
+  "B12": {
+   "name": "Breaker Strike",
+   "icon": "chess-tactical-skill-icons/skills/b12-breaker-strike.svg",
+   "fx": [
+    "critical_burst"
+   ],
+   "sfx": "crit"
+  },
+  "B13": {
+   "name": "Spike Trap",
+   "icon": "chess-tactical-skill-icons/skills/b13-spike-trap.svg",
+   "fx": [
+    "magic_zone",
+    "trap_trigger"
+   ],
+   "sfx": "trap"
+  },
+  "B14": {
+   "name": "Cleanse",
+   "icon": "chess-tactical-skill-icons/skills/b14-cleanse.svg",
+   "fx": [
+    "healing_pulse"
+   ],
+   "sfx": "buff"
+  },
+  "B15": {
+   "name": "Wither Mark",
+   "icon": "chess-tactical-skill-icons/skills/b15-wither-mark.svg",
+   "fx": [
+    "mark_reticle",
+    "poison_cloud"
+   ],
+   "sfx": "debuff"
+  },
+  "B16": {
+   "name": "Mirror Guard",
+   "icon": "chess-tactical-skill-icons/skills/b16-mirror-guard.svg",
+   "fx": [
+    "mirror_reflect"
+   ],
+   "sfx": "shield"
+  },
+  "B17": {
+   "name": "Smoke Veil",
+   "icon": "chess-tactical-skill-icons/skills/b17-smoke-veil.svg",
+   "fx": [
+    "smoke_veil"
+   ],
+   "sfx": "dash"
+  },
+  "S01": {
+   "name": "Phantom Charge",
+   "icon": "chess-tactical-skill-icons/skills/s01-phantom-charge.svg",
+   "fx": [
+    "dash_trail",
+    "heavy_slash"
+   ],
+   "sfx": "hit_heavy"
+  },
+  "S02": {
+   "name": "Shadow Step",
+   "icon": "chess-tactical-skill-icons/skills/s02-shadow-step.svg",
+   "fx": [
+    "teleport"
+   ],
+   "sfx": "teleport"
+  },
+  "S03": {
+   "name": "Trample",
+   "icon": "chess-tactical-skill-icons/skills/s03-trample.svg",
+   "fx": [
+    "impact"
+   ],
+   "sfx": "area"
+  },
+  "S04": {
+   "name": "Shadow Leap",
+   "icon": "chess-tactical-skill-icons/skills/s04-shadow-leap.svg",
+   "fx": [
+    "teleport",
+    "impact"
+   ],
+   "sfx": "teleport"
+  },
+  "S05": {
+   "name": "Holy Rift",
+   "icon": "chess-tactical-skill-icons/skills/s05-holy-rift.svg",
+   "fx": [
+    "portal_loop",
+    "teleport"
+   ],
+   "sfx": "teleport"
+  },
+  "S06": {
+   "name": "Sacred Light",
+   "icon": "chess-tactical-skill-icons/skills/s06-sacred-light.svg",
+   "fx": [
+    "holy_beam"
+   ],
+   "sfx": "projectile"
+  },
+  "S07": {
+   "name": "Divine Barrier",
+   "icon": "chess-tactical-skill-icons/skills/s07-divine-barrier.svg",
+   "fx": [
+    "barrier_loop"
+   ],
+   "sfx": "shield"
+  },
+  "S08": {
+   "name": "Mend",
+   "icon": "chess-tactical-skill-icons/skills/s08-mend.svg",
+   "fx": [
+    "healing_pulse"
+   ],
+   "sfx": "heal"
+  },
+  "S09": {
+   "name": "Frozen Path",
+   "icon": "chess-tactical-skill-icons/skills/s09-frozen-path.svg",
+   "fx": [
+    "frost_burst"
+   ],
+   "sfx": "debuff"
+  },
+  "S10": {
+   "name": "Fortress",
+   "icon": "chess-tactical-skill-icons/skills/s10-fortress.svg",
+   "fx": [
+    "magic_zone",
+    "shield_activate"
+   ],
+   "sfx": "shield"
+  },
+  "S11": {
+   "name": "Earthquake",
+   "icon": "chess-tactical-skill-icons/skills/s11-earthquake.svg",
+   "fx": [
+    "ground_crack",
+    "impact"
+   ],
+   "sfx": "area"
+  },
+  "S12": {
+   "name": "Bulwark Wall",
+   "icon": "chess-tactical-skill-icons/skills/s12-bulwark-wall.svg",
+   "fx": [
+    "wall_spawn"
+   ],
+   "sfx": "wall"
+  },
+  "S13": {
+   "name": "Anchor Seal",
+   "icon": "chess-tactical-skill-icons/skills/s13-anchor-seal.svg",
+   "fx": [
+    "anchor_seal"
+   ],
+   "sfx": "debuff"
+  },
+  "S14": {
+   "name": "Sacred Guard",
+   "icon": "chess-tactical-skill-icons/skills/s14-sacred-guard.svg",
+   "fx": [
+    "shield_activate"
+   ],
+   "sfx": "buff"
+  },
+  "S15": {
+   "name": "Castle Swap",
+   "icon": "chess-tactical-skill-icons/skills/s15-castle-swap.svg",
+   "fx": [
+    "teleport"
+   ],
+   "sfx": "teleport"
+  },
+  "S16": {
+   "name": "Execution",
+   "icon": "chess-tactical-skill-icons/skills/s16-execution.svg",
+   "fx": [
+    "critical_burst"
+   ],
+   "sfx": "crit"
+  },
+  "S17": {
+   "name": "Meteor Strike",
+   "icon": "chess-tactical-skill-icons/skills/s17-meteor-strike.svg",
+   "fx": [
+    "meteor_strike",
+    "fire_burst"
+   ],
+   "sfx": "area"
+  },
+  "S18": {
+   "name": "Royal Execution",
+   "icon": "chess-tactical-skill-icons/skills/s18-royal-execution.svg",
+   "fx": [
+    "critical_burst"
+   ],
+   "sfx": "crit"
+  },
+  "S19": {
+   "name": "Time Rewind",
+   "icon": "chess-tactical-skill-icons/skills/s19-time-rewind.svg",
+   "fx": [
+    "time_rewind"
+   ],
+   "sfx": "buff"
+  },
+  "S20": {
+   "name": "Phoenix Call",
+   "icon": "chess-tactical-skill-icons/skills/s20-phoenix-call.svg",
+   "fx": [
+    "revive"
+   ],
+   "sfx": "revive"
+  },
+  "S21": {
+   "name": "Decree of Silence",
+   "icon": "chess-tactical-skill-icons/skills/s21-decree-of-silence.svg",
+   "fx": [
+    "silence_seal"
+   ],
+   "sfx": "debuff"
+  },
+  "S22": {
+   "name": "Royal Command",
+   "icon": "chess-tactical-skill-icons/skills/s22-royal-command.svg",
+   "fx": [
+    "buff_aura"
+   ],
+   "sfx": "buff"
+  },
+  "S23": {
+   "name": "Rally",
+   "icon": "chess-tactical-skill-icons/skills/s23-rally.svg",
+   "fx": [
+    "buff_aura"
+   ],
+   "sfx": "buff"
+  },
+  "S24": {
+   "name": "Last Stand",
+   "icon": "chess-tactical-skill-icons/skills/s24-last-stand.svg",
+   "fx": [
+    "shield_activate",
+    "buff_aura"
+   ],
+   "sfx": "buff"
+  },
+  "S25": {
+   "name": "Sanctuary Step",
+   "icon": "chess-tactical-skill-icons/skills/s25-sanctuary-step.svg",
+   "fx": [
+    "teleport"
+   ],
+   "sfx": "teleport"
+  },
+  "B18": {
+   "name": "Hunter's Mark",
+   "icon": "chess-tactical-skill-icons/status/status-mark.svg",
+   "fx": [
+    "mark_reticle"
+   ],
+   "sfx": "debuff"
+  }
+ },
+ "statuses": {
+  "guard": {
+   "name": "Guard",
+   "icon": "chess-tactical-skill-icons/status/status-guard.svg",
+   "fx": "shield_activate",
+   "sfx": "buff"
+  },
+  "barrier": {
+   "name": "Barrier",
+   "icon": "chess-tactical-skill-icons/status/status-barrier.svg",
+   "fx": "barrier_loop",
+   "sfx": "buff"
+  },
+  "evade": {
+   "name": "Evade",
+   "icon": "chess-tactical-skill-icons/status/status-evade.svg",
+   "fx": "evade_ghost",
+   "sfx": "buff"
+  },
+  "smoke": {
+   "name": "Smoke Veil",
+   "icon": "chess-tactical-skill-icons/status/status-smoke.svg",
+   "fx": "smoke_veil",
+   "sfx": "buff"
+  },
+  "chill": {
+   "name": "Chill",
+   "icon": "chess-tactical-skill-icons/status/status-chill.svg",
+   "fx": "frost_burst",
+   "sfx": "debuff"
+  },
+  "immobilize": {
+   "name": "Immobilize",
+   "icon": "chess-tactical-skill-icons/status/status-immobilize.svg",
+   "fx": "root_chain",
+   "sfx": "debuff"
+  },
+  "wither": {
+   "name": "Wither",
+   "icon": "chess-tactical-skill-icons/status/status-wither.svg",
+   "fx": "poison_cloud",
+   "sfx": "debuff"
+  },
+  "silence": {
+   "name": "Silence",
+   "icon": "chess-tactical-skill-icons/status/status-silence.svg",
+   "fx": "silence_seal",
+   "sfx": "debuff"
+  },
+  "mark": {
+   "name": "Mark",
+   "icon": "chess-tactical-skill-icons/status/status-mark.svg",
+   "fx": "mark_reticle",
+   "sfx": "debuff"
+  },
+  "buff": {
+   "name": "Buff",
+   "icon": "chess-tactical-skill-icons/status/status-buff.svg",
+   "fx": "buff_aura",
+   "sfx": "buff"
+  },
+  "redirect": {
+   "name": "Redirect",
+   "icon": "chess-tactical-skill-icons/status/status-redirect.svg",
+   "fx": "shield_activate",
+   "sfx": "buff"
+  }
+ },
+ "events": {
+  "move": {
+   "sfx": "move"
+  },
+  "basicHitLight": {
+   "fx": "impact",
+   "sfx": "hit_light"
+  },
+  "basicHitHeavy": {
+   "fx": "heavy_slash",
+   "sfx": "hit_heavy"
+  },
+  "crit": {
+   "fx": "critical_burst",
+   "sfx": "crit"
+  },
+  "kill": {
+   "fx": "kill_burst",
+   "sfx": "kill"
+  },
+  "promotion": {
+   "fx": "promotion_burst",
+   "sfx": "promote"
+  },
+  "turnStart": {
+   "sfx": "turn_start"
+  },
+  "cooldownReady": {
+   "sfx": "cooldown_ready"
+  },
+  "suddenDeath": {
+   "sfx": "sudden_death"
+  },
+  "win": {
+   "sfx": "win"
+  },
+  "lose": {
+   "sfx": "lose"
+  },
+  "uiClick": {
+   "sfx": "ui_click"
+  },
+  "uiBack": {
+   "sfx": "ui_back"
+  },
+  "select": {
+   "sfx": "select"
+  },
+  "deselect": {
+   "sfx": "deselect"
+  },
+  "invalid": {
+   "sfx": "invalid"
+  },
+  "chat": {
+   "sfx": "chat_pop"
+  },
+  "suddenDeathHit": {
+   "fx": "sudden_death_hit",
+   "sfx": "hit_heavy"
+  }
+ },
+ "overlays": {
+  "move": "highlight-move",
+  "attack": "highlight-attack",
+  "ability": "highlight-ability",
+  "selected": "highlight-selected",
+  "suddenDeath": "hazard-sudden-death",
+  "trap": "marker-trap",
+  "wall": "wall-segment",
+  "suddenDeathRing": "sudden-death-ring"
+ },
+ "skins": {
+  "default": "classic",
+  "manifest": "chess_tactical_assets/skins/skins.json",
+  "ids": [
+   "classic",
+   "frost",
+   "obsidian",
+   "sandstone"
+  ]
+ }
+}

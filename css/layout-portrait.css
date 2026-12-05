@@ -1,0 +1,2 @@
+.stage { grid-template-rows:auto 1fr auto; } .stage .panel.me { display:none; }
+.rotate-hint { display:none; }

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="black bishop">
+  <defs>
+    <linearGradient id="black-bishop-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#242B38"/>
+      <stop offset="0.58" stop-color="#687487"/>
+      <stop offset="1" stop-color="#242B38"/>
+    </linearGradient>
+    <filter id="black-bishop-sh" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+      <feOffset dy="2"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .black-bishop-body{fill:url(#black-bishop-metal);stroke:#0B1019;stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round}
+    .black-bishop-detail{fill:none;stroke:#A8B4C7;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .black-bishop-eye{fill:#F0DCA8;stroke:#0B1019;stroke-width:1.5}
+    .black-bishop-crown{fill:#687487;stroke:#0B1019;stroke-width:2.5}
+  </style>
+  <g class="halo" fill="#E6EDF8" stroke="#E6EDF8" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" opacity=".62"><path d="M64 17 76 37 69 50c10 8 17 18 17 29v7H42v-7c0-11 7-21 17-29l-7-13z"/><path d="M39 87h50l8 19H31zM26 108h76v10H26z"/></g>
+  <g class="black-bishop-body" filter="url(#black-bishop-sh)">
+      <path d="M64 17 76 37 69 50c10 8 17 18 17 29v7H42v-7c0-11 7-21 17-29l-7-13z"/>
+      <path d="M39 87h50l8 19H31zM26 108h76v10H26z"/>
+      <path class="black-bishop-detail" d="M64 25l-6 12 6 8 6-8zM46 96h36"/>
+    </g>
+</svg>

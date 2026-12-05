@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="white frost bishop">
+  <defs>
+    <linearGradient id="frost-bishop-white-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4E9CC"/>
+      <stop offset="0.58" stop-color="#C5A96C"/>
+      <stop offset="1" stop-color="#F4E9CC"/>
+    </linearGradient>
+    <filter id="frost-bishop-white-sh" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+      <feOffset dy="2"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .frost-bishop-white-body{fill:url(#frost-bishop-white-metal);stroke:#725B36;stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round}
+    .frost-bishop-white-detail{fill:none;stroke:#A8864B;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .frost-bishop-white-eye{fill:#3E3527;stroke:#725B36;stroke-width:1.5}
+    .frost-bishop-white-crown{fill:#C5A96C;stroke:#725B36;stroke-width:2.5}
+  </style>
+  <ellipse cx="64" cy="116" rx="58" ry="10" fill="#6FC3E8" opacity=".65"/>
+  <g fill="#BFE8FF" stroke="#3F8FC4" stroke-width="2.5" stroke-linejoin="round" opacity=".95"><path d="M20 72L29 36L38 72L29 98Z"/><path d="M90 72L99 30L108 72L99 100Z"/><path d="M8 94L13 78L18 94L13 106Z"/><path d="M110 94L115 78L120 94L115 106Z"/></g><path d="M29 44V86M99 40V90" stroke="#FFFFFF" stroke-width="1.8" opacity=".7"/>
+  <g class="halo" fill="#141A28" stroke="#141A28" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" opacity=".6"><path d="M64 17 76 37 69 50c10 8 17 18 17 29v7H42v-7c0-11 7-21 17-29l-7-13z"/><path d="M39 87h50l8 19H31zM26 108h76v10H26z"/></g>
+  <g class="frost-bishop-white-body" filter="url(#frost-bishop-white-sh)">
+      <path d="M64 17 76 37 69 50c10 8 17 18 17 29v7H42v-7c0-11 7-21 17-29l-7-13z"/>
+      <path d="M39 87h50l8 19H31zM26 108h76v10H26z"/>
+      <path class="frost-bishop-white-detail" d="M64 25l-6 12 6 8 6-8zM46 96h36"/>
+    </g>
+<g transform="translate(108 104)"><circle r="13" fill="#10161F" stroke="#6FC3E8" stroke-width="3"/><g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="scale(.85)"><path d="M0 -8v16M-7 -4l14 8M-7 4l14 -8" stroke="#6FC3E8"/></g></g>
+</svg>

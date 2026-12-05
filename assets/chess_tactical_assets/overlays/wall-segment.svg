@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Wall segment">
+  <title>Bulwark Wall segment</title>
+  <defs>
+    <linearGradient id="wall-seg-g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8A96A8"/>
+      <stop offset="1" stop-color="#586274"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="30" width="108" height="76" rx="8" fill="url(#wall-seg-g)" stroke="#CDD6E4" stroke-width="5"/>
+  <path d="M12 56h104M12 82h104M46 32v24M82 32v24M28 58v24M64 58v24M100 58v24M46 84v22M82 84v22" stroke="#3E4658" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M16 38h96" stroke="#E6ECF5" stroke-opacity=".6" stroke-width="3" stroke-linecap="round"/>
+</svg>

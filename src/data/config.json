@@ -1,0 +1,306 @@
+{
+ "board": 8,
+ "suddenDeath": {
+  "enabled": true,
+  "after": 40,
+  "interval": 5,
+  "damage": 20,
+  "rings": 4
+ },
+ "hardLimitTurns": 60,
+ "revive": {
+  "maxAge": 6
+ },
+ "defaultPresets": {
+  "Balanced": {
+   "pawn": {
+    "basic": [
+     "B02"
+    ]
+   },
+   "knight": {
+    "basic": [
+     "B01",
+     "B03",
+     "B07"
+    ],
+    "special": [
+     "S01"
+    ]
+   },
+   "bishop": {
+    "basic": [
+     "B03",
+     "B09",
+     "B16"
+    ],
+    "special": [
+     "S06"
+    ]
+   },
+   "rook": {
+    "basic": [
+     "B02",
+     "B07",
+     "B12"
+    ],
+    "special": [
+     "S10"
+    ]
+   },
+   "queen": {
+    "basic": [
+     "B02",
+     "B10",
+     "B12"
+    ],
+    "special": [
+     "S16",
+     "S17"
+    ]
+   },
+   "king": {
+    "basic": [
+     "B07",
+     "B09"
+    ],
+    "special": [
+     "S22"
+    ]
+   }
+  },
+  "Aggressive": {
+   "pawn": {
+    "basic": [
+     "B02"
+    ]
+   },
+   "knight": {
+    "basic": [
+     "B02",
+     "B05",
+     "B03"
+    ],
+    "special": [
+     "S01"
+    ]
+   },
+   "bishop": {
+    "basic": [
+     "B03",
+     "B15",
+     "B02"
+    ],
+    "special": [
+     "S06"
+    ]
+   },
+   "rook": {
+    "basic": [
+     "B02",
+     "B11",
+     "B06"
+    ],
+    "special": [
+     "S11"
+    ]
+   },
+   "queen": {
+    "basic": [
+     "B02",
+     "B03",
+     "B05"
+    ],
+    "special": [
+     "S16",
+     "S17"
+    ]
+   },
+   "king": {
+    "basic": [
+     "B02",
+     "B07"
+    ],
+    "special": [
+     "S22"
+    ]
+   }
+  },
+  "Defensive": {
+   "pawn": {
+    "basic": [
+     "B07"
+    ]
+   },
+   "knight": {
+    "basic": [
+     "B07",
+     "B10",
+     "B01"
+    ],
+    "special": [
+     "S01"
+    ]
+   },
+   "bishop": {
+    "basic": [
+     "B08",
+     "B09",
+     "B17"
+    ],
+    "special": [
+     "S07"
+    ]
+   },
+   "rook": {
+    "basic": [
+     "B07",
+     "B08",
+     "B12"
+    ],
+    "special": [
+     "S10"
+    ]
+   },
+   "queen": {
+    "basic": [
+     "B07",
+     "B08",
+     "B14"
+    ],
+    "special": [
+     "S16",
+     "S19"
+    ]
+   },
+   "king": {
+    "basic": [
+     "B07",
+     "B08"
+    ],
+    "special": [
+     "S24"
+    ]
+   }
+  },
+  "Mobility": {
+   "pawn": {
+    "basic": [
+     "B04"
+    ]
+   },
+   "knight": {
+    "basic": [
+     "B04",
+     "B05",
+     "B13"
+    ],
+    "special": [
+     "S02"
+    ]
+   },
+   "bishop": {
+    "basic": [
+     "B04",
+     "B03",
+     "B17"
+    ],
+    "special": [
+     "S05"
+    ]
+   },
+   "rook": {
+    "basic": [
+     "B04",
+     "B11",
+     "B12"
+    ],
+    "special": [
+     "S13"
+    ]
+   },
+   "queen": {
+    "basic": [
+     "B04",
+     "B05",
+     "B03"
+    ],
+    "special": [
+     "S16",
+     "S17"
+    ]
+   },
+   "king": {
+    "basic": [
+     "B04",
+     "B07"
+    ],
+    "special": [
+     "S25"
+    ]
+   }
+  }
+ },
+ "ai": {
+  "weights": {
+   "material": 1.0,
+   "kingThreat": 0.6,
+   "promo": 0.35,
+   "abilityReady": 0.12,
+   "center": 0.08,
+   "mobility": 0.02,
+   "hazard": 0.8,
+   "oneTimeChargeValue": 3,
+   "aggression": 0.15,
+   "passPenalty": 1.5
+  },
+  "curve": {
+   "depth": [
+    1,
+    1,
+    2,
+    3,
+    4
+   ],
+   "topK": [
+    4,
+    5,
+    7,
+    10,
+    12
+   ],
+   "maxDepthAtLevel": [
+    1,
+    10,
+    25,
+    40,
+    50
+   ]
+  }
+ },
+ "chat": {
+  "playerCooldownTurns": 2,
+  "botCooldownTurns": 3
+ },
+ "version": "1.5.0",
+ "unlocks": {
+  "variants": {
+   "black_knight": 6,
+   "frost_bishop": 15,
+   "paladin": 30,
+   "war_queen": 50
+  },
+  "skins": {
+   "classic": 0,
+   "frost": 10,
+   "obsidian": 25,
+   "sandstone": 40
+  }
+ },
+ "timers": [
+  0,
+  30,
+  60
+ ],
+ "tips": 3
+}

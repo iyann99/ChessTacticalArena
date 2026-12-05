@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="black war queen">
+  <defs>
+    <linearGradient id="war-queen-black-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#242B38"/>
+      <stop offset="0.58" stop-color="#687487"/>
+      <stop offset="1" stop-color="#242B38"/>
+    </linearGradient>
+    <filter id="war-queen-black-sh" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+      <feOffset dy="2"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .war-queen-black-body{fill:url(#war-queen-black-metal);stroke:#0B1019;stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round}
+    .war-queen-black-detail{fill:none;stroke:#A8B4C7;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .war-queen-black-eye{fill:#F0DCA8;stroke:#0B1019;stroke-width:1.5}
+    .war-queen-black-crown{fill:#687487;stroke:#0B1019;stroke-width:2.5}
+  </style>
+  <ellipse cx="64" cy="116" rx="58" ry="10" fill="#E0553F" opacity=".65"/>
+  <g fill="none"><path d="M30 68L8 12" stroke="#5E6A78" stroke-width="9" stroke-linecap="round"/><path d="M30 68L8 12" stroke="#DCE4EC" stroke-width="5" stroke-linecap="round"/><path d="M30 68L42 96" stroke="#4A1F1A" stroke-width="7" stroke-linecap="round"/><path d="M21.6 71.3L38.4 64.7" stroke="#4A1F1A" stroke-width="8" stroke-linecap="round"/><path d="M21.6 71.3L38.4 64.7" stroke="#E0553F" stroke-width="4" stroke-linecap="round"/><path d="M98 68L120 12" stroke="#5E6A78" stroke-width="9" stroke-linecap="round"/><path d="M98 68L120 12" stroke="#DCE4EC" stroke-width="5" stroke-linecap="round"/><path d="M98 68L86 96" stroke="#4A1F1A" stroke-width="7" stroke-linecap="round"/><path d="M106.4 71.3L89.6 64.7" stroke="#4A1F1A" stroke-width="8" stroke-linecap="round"/><path d="M106.4 71.3L89.6 64.7" stroke="#E0553F" stroke-width="4" stroke-linecap="round"/></g>
+  <g class="halo" fill="#E6EDF8" stroke="#E6EDF8" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" opacity=".62"><path d="M28 37l17 12 8-22 11 17 11-17 8 22 17-12-9 48H37z"/><path d="M39 87h50l9 20H30zM24 108h80v10H24z"/></g>
+  <g class="war-queen-black-body" filter="url(#war-queen-black-sh)">
+      <path d="M28 37l17 12 8-22 11 17 11-17 8 22 17-12-9 48H37z"/>
+      <path d="M39 87h50l9 20H30zM24 108h80v10H24z"/>
+      <path class="war-queen-black-detail" d="M43 57h42M47 72h34M46 96h36"/>
+      <circle class="war-queen-black-crown" cx="28" cy="32" r="6"/><circle class="war-queen-black-crown" cx="64" cy="20" r="6"/><circle class="war-queen-black-crown" cx="100" cy="32" r="6"/>
+    </g>
+<g transform="translate(108 104)"><circle r="13" fill="#10161F" stroke="#E0553F" stroke-width="3"/><g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="scale(.85)"><path d="M-7 -7L7 7M7 -7L-7 7" stroke="#E0553F"/></g></g>
+</svg>

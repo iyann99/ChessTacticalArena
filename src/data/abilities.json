@@ -1,0 +1,1357 @@
+{
+ "abilities": [
+  {
+   "id": "B01",
+   "key": "quick_slash",
+   "name": "Quick Slash",
+   "category": "basic",
+   "cooldown": 2,
+   "target": {
+    "kind": "enemyUnit",
+    "shape": "ray8",
+    "range": 1
+   },
+   "effects": [
+    {
+     "op": "damage",
+     "value": 25
+    }
+   ],
+   "tags": [
+    "melee"
+   ],
+   "counteredBy": []
+  },
+  {
+   "id": "B02",
+   "key": "heavy_strike",
+   "name": "Heavy Strike",
+   "category": "basic",
+   "cooldown": 3,
+   "target": {
+    "kind": "enemyUnit",
+    "shape": "ray8",
+    "range": 1
+   },
+   "effects": [
+    {
+     "op": "damage",
+     "value": 55
+    }
+   ],
+   "tags": [
+    "melee"
+   ],
+   "counteredBy": []
+  },
+  {
+   "id": "B03",
+   "key": "energy_shot",
+   "name": "Energy Shot",
+   "category": "basic",
+   "cooldown": 2,
+   "target": {
+    "kind": "enemyUnit",
+    "shape": "ray8",
+    "range": 4,
+    "stopAtFirstUnit": true,
+    "blockedByWall": true
+   },
+   "effects": [
+    {
+     "op": "damage",
+     "value": 40
+    }
+   ],
+   "tags": [
+    "projectile"
+   ],
+   "counteredBy": [
+    "mirror_guard",
+    "evade",
+    "smoke_veil",
+    "bulwark_wall"
+   ]
+  },
+  {
+   "id": "B04",
+   "key": "dash",
+   "name": "Dash",
+   "category": "basic",
+   "cooldown": 3,
+   "target": {
+    "kind": "emptyTile",
+    "shape": "ray8",
+    "range": 3,
+    "requiresClearPath": true
+   },
+   "effects": [
+    {
+     "op": "move",
+     "to": "target",
+     "tag": "selfRelocate"
+    }
+   ],
+   "tags": [
+    "movement"
+   ],
+   "counteredBy": [
+    "anchor_seal",
+    "spike_trap"
+   ]
+  },
+  {
+   "id": "B05",
+   "key": "dash_strike",
+   "name": "Dash Strike",
+   "category": "basic",
+   "cooldown": 3,
+   "target": {
+    "kind": "enemyUnit",
+    "shape": "ray8",
+    "range": 2,
+    "stopAtFirstUnit": true
+   },
+   "effects": [
+    {
+     "op": "move",
+     "to": "beforeTarget",
+     "tag": "selfRelocate"
+    },
+    {
+     "op": "damage",
+     "value": 35,
+     "onlyIfMoved": true
+    }
+   ],
+   "tags": [
+    "melee",
+    "movement"
+   ],
+   "counteredBy": [
+    "anchor_seal",
+    "guard"
+   ]
+  },
+  {
+   "id": "B06",
+   "key": "shockwave",
+   "name": "Shockwave",
+   "category": "basic",
+   "cooldown": 4,
+   "target": {
+    "kind": "self"
+   },
+   "effects": [
+    {
+     "op": "damage",
+     "value": 25,
+     "who": "enemiesInArea",
+     "area": {
+      "radius": 1,
+      "center": "self"
+     }
+    }
+   ],
+   "tags": [
+    "aoe"
+   ],
+   "counteredBy": []
+  },
+  {
+   "id": "B07",
+   "key": "guard",
+   "name": "Guard",
+   "category": "basic",
+   "cooldown": 3,
+   "target": {
+    "kind": "self"
+   },
+   "effects": [
+    {
+     "op": "applyStatus",
+     "status": "guard",
+     "duration": 1,
+     "who": "self"
+    }
+   ],
+   "tags": [
+    "defense"
+   ],
+   "counteredBy": []
+  },
+  {
+   "id": "B08",
+   "key": "barrier",
+   "name": "Barrier",
+   "category": "basic",
+   "cooldown": 4,
+   "target": {
+    "kind": "self"
+   },
+   "effects": [
+    {
+     "op": "shield",
+     "value": 100,
+     "duration": 1,
+     "who": "self"
+    }
+   ],
+   "tags": [
+    "defense"
+   ],
+   "counteredBy": []
+  },
+  {
+   "id": "B09",
+   "key": "heal_pulse",
+   "name": "Heal Pulse",
+   "category": "basic",
+   "cooldown": 5,
+   "target": {
+    "kind": "self"
+   },
+   "effects": [
+    {
+     "op": "heal",
+     "value": 50,
+     "who": "self"
+    }
+   ],
+   "tags": [
+    "heal"
+   ],
+   "counteredBy": []
+  },
+  {
+   "id": "B10",
+   "key": "evade",
+   "name": "Evade",
+   "category": "basic",
+   "cooldown": 4,
+   "target": {
+    "kind": "self"
+   },
+   "effects": [
+    {
+     "op": "applyStatus",
+     "status": "evade",
+     "duration": 1,
+     "who": "self"
+    }
+   ],
+   "tags": [
+    "defense"
+   ],
+   "counteredBy": []
+  },
+  {
+   "id": "B11",
+   "key": "hook",
+   "name": "Hook",
+   "category": "basic",
+   "cooldown": 3,
+   "target": {
+    "kind": "enemyUnit",
+    "shape": "ray8",
+    "range": 4,
+    "stopAtFirstUnit": true
+   },
+   "effects": [
+    {
+     "op": "pull",
+     "to": "frontOfCaster",
+     "tag": "forcedMove"
+    },
+    {
+     "op": "damage",
+     "value": 20
+    }
+   ],
+   "tags": [
+    "displacement"
+   ],
+   "counteredBy": [
+    "guard",
+    "evade",
+    "bulwark_wall"
+   ]
+  },
+  {
+   "id": "B12",
+   "key": "breaker_strike",
+   "name": "Breaker Strike",
+   "category": "basic",
+   "cooldown": 3,
+   "target": {
+    "kind": "enemyUnit",
+    "shape": "ray8",
+    "range": 1
+   },
+   "effects": [
+    {
+     "op": "damage",
+     "value": 35,
+     "breakBarrier": true,
+     "ignoreGuard": true
+    }
+   ],
+   "tags": [
+    "melee",
+    "antiBarrier"
+   ],
+   "counteredBy": []
+  },
+  {
+   "id": "B13",
+   "key": "spike_trap",
+   "name": "Spike Trap",
+   "category": "basic",
+   "cooldown": 4,
+   "target": {
+    "kind": "emptyTile",
+    "shape": "radius",
+    "range": 2
+   },
+   "effects": [
+    {
+     "op": "createZone",
+     "zone": {
+      "kind": "trap",
+      "duration": 3,
+      "effects": [
+       {
+        "op": "damage",
+        "value": 40
+       },
+       {
+        "op": "applyStatus",
+        "status": "immobilize",
+        "duration": 1,
+        "who": "target"
+       }
+      ]
+     }
+    }
+   ],
+   "tags": [
+    "trap"
+   ],
+   "counteredBy": []
+  },
+  {
+   "id": "B14",
+   "key": "cleanse",
+   "name": "Cleanse",
+   "category": "basic",
+   "cooldown": 4,
+   "target": {
+    "kind": "self"
+   },
+   "effects": [
+    {
+     "op": "cleanse",
+     "who": "self"
+    },
+    {
+     "op": "applyStatus",
+     "status": "immune",
+     "duration": 1,
+     "who": "self"
+    }
+   ],
+   "tags": [
+    "defense"
+   ],
+   "counteredBy": []
+  },
+  {
+   "id": "B15",
+   "key": "wither_mark",
+   "name": "Wither Mark",
+   "category": "basic",
+   "cooldown": 4,
+   "target": {
+    "kind": "enemyUnit",
+    "shape": "radius",
+    "range": 3
+   },
+   "effects": [
+    {
+     "op": "damage",
+     "value": 15
+    },
+    {
+     "op": "applyStatus",
+     "status": "wither",
+     "duration": 3,
+     "who": "target"
+    }
+   ],
+   "tags": [
+    "antiHeal"
+   ],
+   "counteredBy": []
+  },
+  {
+   "id": "B16",
+   "key": "mirror_guard",
+   "name": "Mirror Guard",
+   "category": "basic",
+   "cooldown": 5,
+   "target": {
+    "kind": "self"
+   },
+   "effects": [
+    {
+     "op": "applyStatus",
+     "status": "mirror",
+     "duration": 1,
+     "who": "self"
+    }
+   ],
+   "tags": [
+    "defense",
+    "antiProjectile"
+   ],
+   "counteredBy": []
+  },
+  {
+   "id": "B17",
+   "key": "smoke_veil",
+   "name": "Smoke Veil",
+   "category": "basic",
+   "cooldown": 4,
+   "target": {
+    "kind": "self"
+   },
+   "effects": [
+    {
+     "op": "applyStatus",
+     "status": "smoke",
+     "duration": 1,
+     "who": "self"
+    }
+   ],
+   "tags": [
+    "defense"
+   ],
+   "counteredBy": []
+  },
+  {
+   "id": "S01",
+   "key": "phantom_charge",
+   "name": "Phantom Charge",
+   "category": "special",
+   "cooldown": 3,
+   "target": {
+    "kind": "enemyUnit",
+    "shape": "ray8",
+    "range": 3,
+    "stopAtFirstUnit": true
+   },
+   "effects": [
+    {
+     "op": "damage",
+     "value": 60
+    },
+    {
+     "op": "push",
+     "tiles": 1,
+     "tag": "forcedMove"
+    },
+    {
+     "op": "move",
+     "to": "beforeTarget",
+     "tag": "selfRelocate"
+    }
+   ],
+   "tags": [
+    "melee",
+    "displacement"
+   ],
+   "counteredBy": [
+    "guard",
+    "evade",
+    "bulwark_wall",
+    "anchor_seal"
+   ],
+   "req": [
+    {
+     "types": [
+      "knight",
+      "queen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S02",
+   "key": "shadow_step",
+   "name": "Shadow Step",
+   "category": "special",
+   "cooldown": 4,
+   "target": {
+    "kind": "emptyTile",
+    "shape": "radius",
+    "range": 4,
+    "adjacentToEnemy": true
+   },
+   "effects": [
+    {
+     "op": "teleport",
+     "to": "target",
+     "tag": "selfRelocate"
+    }
+   ],
+   "tags": [
+    "movement"
+   ],
+   "counteredBy": [
+    "anchor_seal",
+    "spike_trap"
+   ],
+   "req": [
+    {
+     "types": [
+      "knight"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S03",
+   "key": "trample",
+   "name": "Trample",
+   "category": "special",
+   "cooldown": 4,
+   "target": {
+    "kind": "emptyTile",
+    "shape": "knightL",
+    "range": 1
+   },
+   "effects": [
+    {
+     "op": "teleport",
+     "to": "target",
+     "tag": "selfRelocate"
+    },
+    {
+     "op": "damage",
+     "value": 30,
+     "who": "enemiesInArea",
+     "area": {
+      "radius": 1,
+      "center": "self"
+     },
+     "onlyIfMoved": true
+    }
+   ],
+   "tags": [
+    "aoe",
+    "movement"
+   ],
+   "counteredBy": [
+    "anchor_seal"
+   ],
+   "req": [
+    {
+     "types": [
+      "knight"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S04",
+   "key": "shadow_leap",
+   "name": "Shadow Leap",
+   "category": "special",
+   "cooldown": 4,
+   "target": {
+    "kind": "emptyTile",
+    "shape": "radius",
+    "range": 3
+   },
+   "effects": [
+    {
+     "op": "teleport",
+     "to": "target",
+     "tag": "selfRelocate"
+    },
+    {
+     "op": "damage",
+     "value": 40,
+     "who": "enemiesInArea",
+     "area": {
+      "radius": 1,
+      "center": "self"
+     },
+     "onlyIfMoved": true
+    }
+   ],
+   "tags": [
+    "aoe",
+    "movement"
+   ],
+   "counteredBy": [
+    "anchor_seal"
+   ],
+   "req": [
+    {
+     "types": [
+      "knight"
+     ],
+     "variant": "black_knight"
+    }
+   ]
+  },
+  {
+   "id": "S05",
+   "key": "holy_rift",
+   "name": "Holy Rift",
+   "category": "special",
+   "cooldown": 5,
+   "target": {
+    "kind": "emptyTile",
+    "shape": "rayDiag",
+    "range": 4
+   },
+   "effects": [
+    {
+     "op": "createZone",
+     "zone": {
+      "kind": "portal",
+      "duration": 2
+     }
+    }
+   ],
+   "tags": [
+    "movement"
+   ],
+   "counteredBy": [],
+   "req": [
+    {
+     "types": [
+      "bishop"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S06",
+   "key": "sacred_light",
+   "name": "Sacred Light",
+   "category": "special",
+   "cooldown": 4,
+   "target": {
+    "kind": "enemyUnit",
+    "shape": "rayDiag",
+    "range": 5,
+    "pierceUnits": true,
+    "uniquePerRay": true,
+    "blockedByWall": true
+   },
+   "effects": [
+    {
+     "op": "damage",
+     "value": 45,
+     "who": "enemiesOnRay"
+    }
+   ],
+   "tags": [
+    "projectile"
+   ],
+   "counteredBy": [
+    "mirror_guard",
+    "evade",
+    "smoke_veil",
+    "bulwark_wall"
+   ],
+   "req": [
+    {
+     "types": [
+      "bishop"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S07",
+   "key": "divine_barrier",
+   "name": "Divine Barrier",
+   "category": "special",
+   "cooldown": 5,
+   "target": {
+    "kind": "self"
+   },
+   "effects": [
+    {
+     "op": "shield",
+     "value": 80,
+     "duration": 1,
+     "who": "alliesAndSelfInArea",
+     "area": {
+      "radius": 1,
+      "center": "self"
+     }
+    }
+   ],
+   "tags": [
+    "defense"
+   ],
+   "counteredBy": [],
+   "req": [
+    {
+     "types": [
+      "bishop",
+      "queen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S08",
+   "key": "mend",
+   "name": "Mend",
+   "category": "special",
+   "cooldown": 4,
+   "target": {
+    "kind": "allyUnit",
+    "shape": "radius",
+    "range": 3
+   },
+   "effects": [
+    {
+     "op": "heal",
+     "value": 70,
+     "who": "target"
+    }
+   ],
+   "tags": [
+    "heal"
+   ],
+   "counteredBy": [],
+   "req": [
+    {
+     "types": [
+      "bishop"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S09",
+   "key": "frozen_path",
+   "name": "Frozen Path",
+   "category": "special",
+   "cooldown": 4,
+   "target": {
+    "kind": "enemyUnit",
+    "shape": "rayDiag",
+    "range": 4,
+    "stopAtFirstUnit": true
+   },
+   "effects": [
+    {
+     "op": "damage",
+     "value": 25
+    },
+    {
+     "op": "applyStatus",
+     "status": "chill",
+     "duration": 2,
+     "who": "target"
+    }
+   ],
+   "tags": [
+    "debuff"
+   ],
+   "counteredBy": [],
+   "req": [
+    {
+     "types": [
+      "bishop"
+     ],
+     "variant": "frost_bishop"
+    }
+   ]
+  },
+  {
+   "id": "S10",
+   "key": "fortress",
+   "name": "Fortress",
+   "category": "special",
+   "cooldown": 6,
+   "target": {
+    "kind": "self"
+   },
+   "effects": [
+    {
+     "op": "applyStatus",
+     "status": "fortress",
+     "duration": 2,
+     "who": "alliesAndSelfInArea",
+     "area": {
+      "radius": 1,
+      "center": "self"
+     }
+    }
+   ],
+   "tags": [
+    "defense"
+   ],
+   "counteredBy": [],
+   "req": [
+    {
+     "types": [
+      "rook"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S11",
+   "key": "earthquake",
+   "name": "Earthquake",
+   "category": "special",
+   "cooldown": 6,
+   "target": {
+    "kind": "self"
+   },
+   "effects": [
+    {
+     "op": "damage",
+     "value": 35,
+     "who": "enemiesInArea",
+     "area": {
+      "radius": 2,
+      "center": "self"
+     }
+    },
+    {
+     "op": "applyStatus",
+     "status": "chill",
+     "duration": 1,
+     "who": "enemiesInArea",
+     "area": {
+      "radius": 2,
+      "center": "self"
+     }
+    }
+   ],
+   "tags": [
+    "aoe"
+   ],
+   "counteredBy": [],
+   "req": [
+    {
+     "types": [
+      "rook"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S12",
+   "key": "bulwark_wall",
+   "name": "Bulwark Wall",
+   "category": "special",
+   "cooldown": 6,
+   "target": {
+    "kind": "emptyTile",
+    "shape": "ray8",
+    "range": 3
+   },
+   "effects": [
+    {
+     "op": "spawnWall",
+     "length": 3,
+     "duration": 3
+    }
+   ],
+   "tags": [
+    "wall"
+   ],
+   "counteredBy": [],
+   "req": [
+    {
+     "types": [
+      "rook"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S13",
+   "key": "anchor_seal",
+   "name": "Anchor Seal",
+   "category": "special",
+   "cooldown": 5,
+   "target": {
+    "kind": "anyTile",
+    "shape": "radius",
+    "range": 4
+   },
+   "effects": [
+    {
+     "op": "createZone",
+     "zone": {
+      "kind": "anchorSeal",
+      "duration": 2,
+      "area": {
+       "radius": 1
+      }
+     }
+    }
+   ],
+   "tags": [
+    "zone",
+    "antiTeleport"
+   ],
+   "counteredBy": [],
+   "req": [
+    {
+     "types": [
+      "bishop",
+      "rook"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S14",
+   "key": "sacred_guard",
+   "name": "Sacred Guard",
+   "category": "special",
+   "cooldown": 5,
+   "target": {
+    "kind": "self"
+   },
+   "effects": [
+    {
+     "op": "applyStatus",
+     "status": "redirect",
+     "duration": 2,
+     "who": "alliesInArea",
+     "area": {
+      "radius": 1,
+      "center": "self"
+     },
+     "redirectToCaster": true
+    }
+   ],
+   "tags": [
+    "defense"
+   ],
+   "counteredBy": [],
+   "req": [
+    {
+     "types": [
+      "rook"
+     ],
+     "variant": "paladin"
+    }
+   ]
+  },
+  {
+   "id": "S15",
+   "key": "castle_swap",
+   "name": "Castle Swap",
+   "category": "special",
+   "cooldown": 4,
+   "target": {
+    "kind": "allyUnit",
+    "shape": "ray4",
+    "range": 7,
+    "stopAtFirstUnit": true,
+    "requiresClearLine": true
+   },
+   "effects": [
+    {
+     "op": "swap",
+     "tag": "selfRelocate"
+    }
+   ],
+   "tags": [
+    "movement"
+   ],
+   "counteredBy": [],
+   "req": [
+    {
+     "types": [
+      "rook"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S16",
+   "key": "execution",
+   "name": "Execution",
+   "category": "special",
+   "cooldown": 5,
+   "target": {
+    "kind": "enemyUnit",
+    "shape": "ray8",
+    "range": 1
+   },
+   "effects": [
+    {
+     "op": "damage",
+     "value": 80,
+     "conditional": [
+      {
+       "when": {
+        "targetHpPctLt": 40
+       },
+       "addPct": 60
+      }
+     ]
+    }
+   ],
+   "tags": [
+    "melee"
+   ],
+   "counteredBy": [],
+   "req": [
+    {
+     "types": [
+      "queen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S17",
+   "key": "meteor_strike",
+   "name": "Meteor Strike",
+   "category": "special",
+   "cooldown": 6,
+   "target": {
+    "kind": "anyTile",
+    "shape": "radius",
+    "range": 5
+   },
+   "effects": [
+    {
+     "op": "damage",
+     "value": 55,
+     "who": "enemiesInArea",
+     "area": {
+      "radius": 1,
+      "center": "target"
+     }
+    }
+   ],
+   "tags": [
+    "aoe"
+   ],
+   "counteredBy": [],
+   "req": [
+    {
+     "types": [
+      "queen"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S18",
+   "key": "royal_execution",
+   "name": "Royal Execution",
+   "category": "special",
+   "cooldown": 7,
+   "target": {
+    "kind": "enemyUnit",
+    "shape": "radius",
+    "range": 2
+   },
+   "effects": [
+    {
+     "op": "damage",
+     "value": 50,
+     "conditional": [
+      {
+       "when": {
+        "targetHpPctLt": 30
+       },
+       "set": 130
+      }
+     ]
+    }
+   ],
+   "tags": [
+    "melee"
+   ],
+   "counteredBy": [],
+   "req": [
+    {
+     "types": [
+      "queen"
+     ],
+     "variant": "war_queen"
+    }
+   ]
+  },
+  {
+   "id": "S19",
+   "key": "time_rewind",
+   "name": "Time Rewind",
+   "category": "special",
+   "cooldown": 12,
+   "target": {
+    "kind": "allyUnit",
+    "shape": "radius",
+    "range": 3,
+    "includeSelf": true
+   },
+   "effects": [
+    {
+     "op": "resetCooldown",
+     "who": "target"
+    }
+   ],
+   "tags": [
+    "support"
+   ],
+   "counteredBy": [],
+   "req": [
+    {
+     "types": [
+      "queen",
+      "king"
+     ]
+    }
+   ],
+   "oncePerMatch": true
+  },
+  {
+   "id": "S20",
+   "key": "phoenix_call",
+   "name": "Phoenix Call",
+   "category": "special",
+   "cooldown": 12,
+   "target": {
+    "kind": "deadAlly",
+    "shape": "radius",
+    "range": 1,
+    "maxAge": 6
+   },
+   "effects": [
+    {
+     "op": "reviveUnit",
+     "hpPct": 0.4
+    }
+   ],
+   "tags": [
+    "revive"
+   ],
+   "counteredBy": [],
+   "req": [
+    {
+     "types": [
+      "queen"
+     ]
+    },
+    {
+     "types": [
+      "bishop"
+     ],
+     "elite": true
+    }
+   ],
+   "oncePerMatch": true
+  },
+  {
+   "id": "S21",
+   "key": "decree_of_silence",
+   "name": "Decree of Silence",
+   "category": "special",
+   "cooldown": 7,
+   "target": {
+    "kind": "enemyUnit",
+    "shape": "radius",
+    "range": 4
+   },
+   "effects": [
+    {
+     "op": "applyStatus",
+     "status": "silence",
+     "duration": 2,
+     "who": "target"
+    }
+   ],
+   "tags": [
+    "debuff"
+   ],
+   "counteredBy": [],
+   "req": [
+    {
+     "types": [
+      "queen",
+      "king"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S22",
+   "key": "royal_command",
+   "name": "Royal Command",
+   "category": "special",
+   "cooldown": 5,
+   "target": {
+    "kind": "self"
+   },
+   "effects": [
+    {
+     "op": "applyStatus",
+     "status": "command",
+     "duration": 2,
+     "who": "alliesAndSelfInArea",
+     "area": {
+      "radius": 2,
+      "center": "self"
+     }
+    }
+   ],
+   "tags": [
+    "buff"
+   ],
+   "counteredBy": [],
+   "req": [
+    {
+     "types": [
+      "king"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S23",
+   "key": "rally",
+   "name": "Rally",
+   "category": "special",
+   "cooldown": 6,
+   "target": {
+    "kind": "self"
+   },
+   "effects": [
+    {
+     "op": "reduceCooldown",
+     "amount": 1,
+     "who": "alliesInArea",
+     "area": {
+      "radius": 2,
+      "center": "self"
+     }
+    }
+   ],
+   "tags": [
+    "support"
+   ],
+   "counteredBy": [],
+   "req": [
+    {
+     "types": [
+      "king"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "S24",
+   "key": "last_stand",
+   "name": "Last Stand",
+   "category": "special",
+   "cooldown": 8,
+   "target": {
+    "kind": "self"
+   },
+   "effects": [
+    {
+     "op": "applyStatus",
+     "status": "resolve",
+     "duration": 2,
+     "who": "self"
+    },
+    {
+     "op": "heal",
+     "value": 40,
+     "who": "self"
+    }
+   ],
+   "tags": [
+    "defense"
+   ],
+   "counteredBy": [],
+   "req": [
+    {
+     "types": [
+      "king"
+     ]
+    }
+   ],
+   "oncePerMatch": true,
+   "condition": {
+    "selfHpPctLt": 35
+   }
+  },
+  {
+   "id": "S25",
+   "key": "sanctuary_step",
+   "name": "Sanctuary Step",
+   "category": "special",
+   "cooldown": 4,
+   "target": {
+    "kind": "allyUnit",
+    "shape": "radius",
+    "range": 1
+   },
+   "effects": [
+    {
+     "op": "swap",
+     "tag": "selfRelocate"
+    }
+   ],
+   "tags": [
+    "movement"
+   ],
+   "counteredBy": [],
+   "req": [
+    {
+     "types": [
+      "king"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "B18",
+   "key": "hunters_mark",
+   "name": "Hunter's Mark",
+   "category": "basic",
+   "cooldown": 4,
+   "target": {
+    "kind": "enemyUnit",
+    "shape": "radius",
+    "range": 4
+   },
+   "effects": [
+    {
+     "op": "applyStatus",
+     "status": "mark",
+     "duration": 2,
+     "who": "target"
+    }
+   ],
+   "tags": [
+    "debuff"
+   ],
+   "counteredBy": [
+    "cleanse"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+.match { flex-direction:row; flex-wrap:wrap; }
+.match .topbar { width:100%; flex:0 0 auto; }
+.stage { grid-template-columns:150px 1fr; flex:1 1 60%; } .stage .panel.opp { flex-direction:column; align-self:start; text-align:center; } .stage .panel.me { display:none; }
+.bottom { flex:0 0 260px; max-height:calc(100% - 56px); overflow:auto; } .abbar { flex-direction:column; overflow-y:auto; overflow-x:hidden; } .ab { width:100%; }
+@media (max-height:420px) { .stage { grid-template-columns:110px 1fr; } .bottom { flex-basis:220px; } }

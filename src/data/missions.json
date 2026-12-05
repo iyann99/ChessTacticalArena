@@ -1,0 +1,415 @@
+{
+ "dailyCount": 3,
+ "rerolls": 1,
+ "pool": [
+  {
+   "id": "d_win",
+   "cat": "win",
+   "diff": 1,
+   "kind": "count",
+   "target": 1,
+   "pts": 10,
+   "text": {
+    "id": "Menangkan 1 match",
+    "en": "Win 1 match"
+   },
+   "cond": {
+    "won": true
+   }
+  },
+  {
+   "id": "d_win2",
+   "cat": "win",
+   "diff": 2,
+   "kind": "count",
+   "target": 2,
+   "pts": 20,
+   "text": {
+    "id": "Menangkan 2 match",
+    "en": "Win 2 matches"
+   },
+   "cond": {
+    "won": true
+   }
+  },
+  {
+   "id": "d_kills",
+   "cat": "kill",
+   "diff": 1,
+   "kind": "sum",
+   "target": 6,
+   "pts": 10,
+   "text": {
+    "id": "Kalahkan 6 bidak musuh",
+    "en": "Defeat 6 enemy pieces"
+   },
+   "stat": "kills"
+  },
+  {
+   "id": "d_kills2",
+   "cat": "kill",
+   "diff": 2,
+   "kind": "sum",
+   "target": 12,
+   "pts": 18,
+   "text": {
+    "id": "Kalahkan 12 bidak musuh",
+    "en": "Defeat 12 enemy pieces"
+   },
+   "stat": "kills"
+  },
+  {
+   "id": "d_abil",
+   "cat": "ability",
+   "diff": 1,
+   "kind": "sum",
+   "target": 6,
+   "pts": 10,
+   "text": {
+    "id": "Pakai ability 6 kali",
+    "en": "Use abilities 6 times"
+   },
+   "stat": "abilityUses"
+  },
+  {
+   "id": "d_special",
+   "cat": "ability",
+   "diff": 2,
+   "kind": "sum",
+   "target": 3,
+   "pts": 15,
+   "text": {
+    "id": "Pakai ability Special 3 kali",
+    "en": "Use Special abilities 3 times"
+   },
+   "stat": "specialUses"
+  },
+  {
+   "id": "d_diff",
+   "cat": "variety",
+   "diff": 2,
+   "kind": "best",
+   "target": 5,
+   "pts": 15,
+   "text": {
+    "id": "Pakai 5 ability berbeda dalam satu match",
+    "en": "Use 5 different abilities in one match"
+   },
+   "stat": "distinctAbilities"
+  },
+  {
+   "id": "d_promo",
+   "cat": "promo",
+   "diff": 1,
+   "kind": "sum",
+   "target": 1,
+   "pts": 10,
+   "text": {
+    "id": "Promosikan 1 bidak",
+    "en": "Promote 1 piece"
+   },
+   "stat": "promotions"
+  },
+  {
+   "id": "d_promo2",
+   "cat": "promo",
+   "diff": 2,
+   "kind": "sum",
+   "target": 3,
+   "pts": 20,
+   "text": {
+    "id": "Promosikan 3 bidak",
+    "en": "Promote 3 pieces"
+   },
+   "stat": "promotions"
+  },
+  {
+   "id": "d_crit",
+   "cat": "hit",
+   "diff": 1,
+   "kind": "sum",
+   "target": 3,
+   "pts": 10,
+   "text": {
+    "id": "Lakukan 3 serangan CRIT",
+    "en": "Land 3 CRIT hits"
+   },
+   "stat": "crits"
+  },
+  {
+   "id": "d_hit",
+   "cat": "hit",
+   "diff": 2,
+   "kind": "best",
+   "target": 90,
+   "pts": 15,
+   "text": {
+    "id": "Satu serangan dengan damage ≥90",
+    "en": "Land a single hit of 90+ damage"
+   },
+   "stat": "maxHit"
+  },
+  {
+   "id": "d_heal",
+   "cat": "support",
+   "diff": 2,
+   "kind": "best",
+   "target": 150,
+   "pts": 15,
+   "text": {
+    "id": "Pulihkan total 150 HP dalam satu match",
+    "en": "Restore 150 HP in one match"
+   },
+   "stat": "healed"
+  },
+  {
+   "id": "d_fast",
+   "cat": "speed",
+   "diff": 3,
+   "kind": "count",
+   "target": 1,
+   "pts": 25,
+   "text": {
+    "id": "Menang di level ≥5 dalam ≤32 giliran",
+    "en": "Win on level 5+ within 32 turns"
+   },
+   "cond": {
+    "won": true,
+    "turns": {
+     "max": 32
+    },
+    "level": {
+     "min": 5
+    },
+    "mode": [
+     "campaign",
+     "custom"
+    ]
+   }
+  },
+  {
+   "id": "d_clean",
+   "cat": "clean",
+   "diff": 3,
+   "kind": "count",
+   "target": 1,
+   "pts": 25,
+   "text": {
+    "id": "Menang dengan kehilangan ≤3 bidak",
+    "en": "Win while losing at most 3 pieces"
+   },
+   "cond": {
+    "won": true,
+    "lost": {
+     "max": 3
+    }
+   }
+  }
+ ],
+ "special": [
+  {
+   "id": "s_breaker",
+   "cat": "special",
+   "diff": 2,
+   "kind": "sum",
+   "target": 3,
+   "pts": 40,
+   "text": {
+    "id": "Hancurkan 3 Barrier musuh dengan Breaker Strike (total, lintas match)",
+    "en": "Break 3 enemy Barriers with Breaker Strike (total, across matches)"
+   },
+   "stat": "barrierBreaks"
+  },
+  {
+   "id": "s_meteor",
+   "cat": "special",
+   "diff": 2,
+   "kind": "sum",
+   "target": 5,
+   "pts": 40,
+   "text": {
+    "id": "Kalahkan 5 bidak dengan Meteor Strike (total)",
+    "en": "Defeat 5 pieces with Meteor Strike (total)"
+   },
+   "stat": "killsMeteor"
+  },
+  {
+   "id": "s_medic",
+   "cat": "special",
+   "diff": 2,
+   "kind": "best",
+   "target": 300,
+   "pts": 40,
+   "text": {
+    "id": "Pulihkan 300 HP dalam satu match",
+    "en": "Restore 300 HP in a single match"
+   },
+   "stat": "healed"
+  },
+  {
+   "id": "s_all",
+   "cat": "special",
+   "diff": 2,
+   "kind": "best",
+   "target": 8,
+   "pts": 60,
+   "text": {
+    "id": "Pakai 8 ability berbeda dalam satu match",
+    "en": "Use 8 different abilities in one match"
+   },
+   "stat": "distinctAbilities"
+  },
+  {
+   "id": "s_noqueen",
+   "cat": "special",
+   "diff": 3,
+   "kind": "count",
+   "target": 1,
+   "pts": 50,
+   "text": {
+    "id": "Menang di level ≥8 tanpa kehilangan Queen",
+    "en": "Win on level 8+ without losing a Queen"
+   },
+   "cond": {
+    "won": true,
+    "lostQueen": {
+     "max": 0
+    },
+    "level": {
+     "min": 8
+    },
+    "mode": [
+     "campaign",
+     "custom"
+    ]
+   }
+  },
+  {
+   "id": "s_random",
+   "cat": "special",
+   "diff": 2,
+   "kind": "count",
+   "target": 1,
+   "pts": 40,
+   "text": {
+    "id": "Menangkan 1 match mode Random Skill",
+    "en": "Win 1 Random Skill match"
+   },
+   "cond": {
+    "won": true,
+    "randomSkill": true
+   }
+  },
+  {
+   "id": "s_comeback",
+   "cat": "special",
+   "diff": 3,
+   "kind": "count",
+   "target": 1,
+   "pts": 70,
+   "text": {
+    "id": "Menang setelah King-mu sempat di bawah 30% HP",
+    "en": "Win after your King dipped below 30% HP"
+   },
+   "cond": {
+    "won": true,
+    "kingMinFrac": {
+     "max": 0.3
+    }
+   }
+  },
+  {
+   "id": "s_blitz",
+   "cat": "special",
+   "diff": 3,
+   "kind": "count",
+   "target": 1,
+   "pts": 80,
+   "text": {
+    "id": "Menang di level ≥20 dalam ≤28 giliran",
+    "en": "Win on level 20+ within 28 turns"
+   },
+   "cond": {
+    "won": true,
+    "turns": {
+     "max": 28
+    },
+    "level": {
+     "min": 20
+    },
+    "mode": [
+     "campaign",
+     "custom"
+    ]
+   }
+  },
+  {
+   "id": "s_kingspecial",
+   "cat": "special",
+   "diff": 3,
+   "kind": "count",
+   "target": 1,
+   "pts": 60,
+   "text": {
+    "id": "Kalahkan King lawan dengan ability Special",
+    "en": "Defeat the enemy King with a Special ability"
+   },
+   "cond": {
+    "won": true,
+    "kingKillBySpecial": true
+   }
+  }
+ ],
+ "ranks": [
+  {
+   "min": 0,
+   "en": "Recruit",
+   "id": "Rekrut"
+  },
+  {
+   "min": 40,
+   "en": "Squire",
+   "id": "Pengawal"
+  },
+  {
+   "min": 120,
+   "en": "Knight",
+   "id": "Ksatria"
+  },
+  {
+   "min": 260,
+   "en": "Tactician",
+   "id": "Taktikus"
+  },
+  {
+   "min": 480,
+   "en": "Captain",
+   "id": "Kapten"
+  },
+  {
+   "min": 800,
+   "en": "Strategist",
+   "id": "Ahli Strategi"
+  },
+  {
+   "min": 1250,
+   "en": "Commander",
+   "id": "Komandan"
+  },
+  {
+   "min": 1900,
+   "en": "Warlord",
+   "id": "Panglima"
+  },
+  {
+   "min": 2800,
+   "en": "Grandmaster",
+   "id": "Grandmaster"
+  },
+  {
+   "min": 4000,
+   "en": "Legend",
+   "id": "Legenda"
+  }
+ ]
+}

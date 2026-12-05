@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Status Smoke Veil">
+  <title>Status Smoke Veil</title>
+  <circle cx="64" cy="64" r="58" fill="#7A8699"/>
+  <circle cx="64" cy="64" r="58" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="4"/>
+  <g transform="translate(64 66) scale(.72) translate(-64 -66)" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M27 83c-9-18 12-27 22-18-4-24 25-33 36-13 20-8 36 13 23 29 14 19-7 34-22 25H43c-14 0-22-11-16-23z"/>
+  </g>
+</svg>

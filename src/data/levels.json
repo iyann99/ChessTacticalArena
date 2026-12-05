@@ -1,0 +1,1504 @@
+{
+ "levels": [
+  {
+   "id": 1,
+   "world": 1,
+   "boss": false,
+   "name": "Fajar Si Pemberani",
+   "avatar": 8,
+   "persona": "shy",
+   "ai": {
+    "depth": 1,
+    "topK": 4,
+    "blunder": 0.45,
+    "temperature": 1.2,
+    "abilityPolicy": "random",
+    "abilityRate": 0.25,
+    "counterAware": 0,
+    "loadout": "random",
+    "thinkMs": [
+     504,
+     908
+    ],
+    "timeBudgetMs": 195
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 2,
+   "world": 1,
+   "boss": false,
+   "name": "Lintang Si Bayangan",
+   "avatar": 6,
+   "persona": "calm",
+   "ai": {
+    "depth": 1,
+    "topK": 4,
+    "blunder": 0.44,
+    "temperature": 1.15,
+    "abilityPolicy": "random",
+    "abilityRate": 0.27,
+    "counterAware": 0,
+    "loadout": "random",
+    "thinkMs": [
+     508,
+     916
+    ],
+    "timeBudgetMs": 240
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 3,
+   "world": 1,
+   "boss": false,
+   "name": "Cahya Si Bayangan",
+   "avatar": 4,
+   "persona": "arrogant",
+   "ai": {
+    "depth": 1,
+    "topK": 4,
+    "blunder": 0.42,
+    "temperature": 1.1,
+    "abilityPolicy": "random",
+    "abilityRate": 0.28,
+    "counterAware": 0,
+    "loadout": "random",
+    "thinkMs": [
+     512,
+     924
+    ],
+    "timeBudgetMs": 285
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 4,
+   "world": 1,
+   "boss": false,
+   "name": "Galih Sang Perisai",
+   "avatar": 2,
+   "persona": "calm",
+   "ai": {
+    "depth": 1,
+    "topK": 4,
+    "blunder": 0.41,
+    "temperature": 1.06,
+    "abilityPolicy": "random",
+    "abilityRate": 0.3,
+    "counterAware": 0,
+    "loadout": "random",
+    "thinkMs": [
+     516,
+     932
+    ],
+    "timeBudgetMs": 330
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 5,
+   "world": 1,
+   "boss": false,
+   "name": "Satria Si Licik",
+   "avatar": 9,
+   "persona": "calm",
+   "ai": {
+    "depth": 1,
+    "topK": 4,
+    "blunder": 0.39,
+    "temperature": 1.01,
+    "abilityPolicy": "random",
+    "abilityRate": 0.31,
+    "counterAware": 0,
+    "loadout": "random",
+    "thinkMs": [
+     520,
+     940
+    ],
+    "timeBudgetMs": 375
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 6,
+   "world": 1,
+   "boss": false,
+   "name": "Yudha Si Licik",
+   "avatar": 7,
+   "persona": "cheerful",
+   "ai": {
+    "depth": 1,
+    "topK": 5,
+    "blunder": 0.38,
+    "temperature": 0.97,
+    "abilityPolicy": "random",
+    "abilityRate": 0.33,
+    "counterAware": 0,
+    "loadout": "random",
+    "thinkMs": [
+     524,
+     948
+    ],
+    "timeBudgetMs": 420
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 7,
+   "world": 1,
+   "boss": false,
+   "name": "Dimas Sang Penantang",
+   "avatar": 5,
+   "persona": "arrogant",
+   "ai": {
+    "depth": 1,
+    "topK": 5,
+    "blunder": 0.37,
+    "temperature": 0.92,
+    "abilityPolicy": "random",
+    "abilityRate": 0.34,
+    "counterAware": 0,
+    "loadout": "random",
+    "thinkMs": [
+     528,
+     956
+    ],
+    "timeBudgetMs": 465
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 8,
+   "world": 1,
+   "boss": false,
+   "name": "Wira Sang Juru Taktik",
+   "avatar": 3,
+   "persona": "shy",
+   "ai": {
+    "depth": 1,
+    "topK": 5,
+    "blunder": 0.35,
+    "temperature": 0.88,
+    "abilityPolicy": "random",
+    "abilityRate": 0.36,
+    "counterAware": 0,
+    "loadout": "random",
+    "thinkMs": [
+     532,
+     964
+    ],
+    "timeBudgetMs": 510
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 9,
+   "world": 1,
+   "boss": false,
+   "name": "Tirta Sang Juru Taktik",
+   "avatar": 1,
+   "persona": "cheerful",
+   "ai": {
+    "depth": 1,
+    "topK": 5,
+    "blunder": 0.34,
+    "temperature": 0.84,
+    "abilityPolicy": "random",
+    "abilityRate": 0.37,
+    "counterAware": 0,
+    "loadout": "random",
+    "thinkMs": [
+     536,
+     972
+    ],
+    "timeBudgetMs": 555
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 10,
+   "world": 1,
+   "boss": true,
+   "name": "Jaka Si Bayangan",
+   "avatar": 5,
+   "persona": "arrogant",
+   "ai": {
+    "depth": 1,
+    "topK": 5,
+    "blunder": 0.33,
+    "temperature": 0.8,
+    "abilityPolicy": "random",
+    "abilityRate": 0.39,
+    "counterAware": 0,
+    "loadout": "random",
+    "thinkMs": [
+     540,
+     980
+    ],
+    "timeBudgetMs": 600
+   },
+   "modifiers": {
+    "botHpMult": 1.05
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 11,
+   "world": 2,
+   "boss": false,
+   "name": "Darma Si Teliti",
+   "avatar": 6,
+   "persona": "calm",
+   "ai": {
+    "depth": 1,
+    "topK": 5,
+    "blunder": 0.31,
+    "temperature": 0.76,
+    "abilityPolicy": "heuristic",
+    "abilityRate": 0.4,
+    "counterAware": 0,
+    "loadout": "roleAware",
+    "thinkMs": [
+     544,
+     988
+    ],
+    "timeBudgetMs": 645
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 12,
+   "world": 2,
+   "boss": false,
+   "name": "Reksa Si Teliti",
+   "avatar": 4,
+   "persona": "arrogant",
+   "ai": {
+    "depth": 1,
+    "topK": 5,
+    "blunder": 0.3,
+    "temperature": 0.72,
+    "abilityPolicy": "heuristic",
+    "abilityRate": 0.42,
+    "counterAware": 0,
+    "loadout": "roleAware",
+    "thinkMs": [
+     548,
+     996
+    ],
+    "timeBudgetMs": 690
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 13,
+   "world": 2,
+   "boss": false,
+   "name": "Arga Si Sabar",
+   "avatar": 2,
+   "persona": "calm",
+   "ai": {
+    "depth": 1,
+    "topK": 5,
+    "blunder": 0.29,
+    "temperature": 0.68,
+    "abilityPolicy": "heuristic",
+    "abilityRate": 0.43,
+    "counterAware": 0,
+    "loadout": "roleAware",
+    "thinkMs": [
+     552,
+     1004
+    ],
+    "timeBudgetMs": 735
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 14,
+   "world": 2,
+   "boss": false,
+   "name": "Surya Si Tenang",
+   "avatar": 9,
+   "persona": "calm",
+   "ai": {
+    "depth": 1,
+    "topK": 6,
+    "blunder": 0.27,
+    "temperature": 0.65,
+    "abilityPolicy": "heuristic",
+    "abilityRate": 0.45,
+    "counterAware": 0,
+    "loadout": "roleAware",
+    "thinkMs": [
+     556,
+     1012
+    ],
+    "timeBudgetMs": 780
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 15,
+   "world": 2,
+   "boss": false,
+   "name": "Bagas Si Tenang",
+   "avatar": 7,
+   "persona": "cheerful",
+   "ai": {
+    "depth": 2,
+    "topK": 6,
+    "blunder": 0.26,
+    "temperature": 0.61,
+    "abilityPolicy": "heuristic",
+    "abilityRate": 0.46,
+    "counterAware": 0,
+    "loadout": "roleAware",
+    "thinkMs": [
+     560,
+     1020
+    ],
+    "timeBudgetMs": 825
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 16,
+   "world": 2,
+   "boss": false,
+   "name": "Bima Sang Juru Taktik",
+   "avatar": 5,
+   "persona": "arrogant",
+   "ai": {
+    "depth": 2,
+    "topK": 6,
+    "blunder": 0.25,
+    "temperature": 0.58,
+    "abilityPolicy": "heuristic",
+    "abilityRate": 0.48,
+    "counterAware": 0,
+    "loadout": "roleAware",
+    "thinkMs": [
+     564,
+     1028
+    ],
+    "timeBudgetMs": 870
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 17,
+   "world": 2,
+   "boss": false,
+   "name": "Bayu Sang Strategis",
+   "avatar": 3,
+   "persona": "shy",
+   "ai": {
+    "depth": 2,
+    "topK": 6,
+    "blunder": 0.24,
+    "temperature": 0.54,
+    "abilityPolicy": "heuristic",
+    "abilityRate": 0.49,
+    "counterAware": 0,
+    "loadout": "roleAware",
+    "thinkMs": [
+     568,
+     1036
+    ],
+    "timeBudgetMs": 915
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 18,
+   "world": 2,
+   "boss": false,
+   "name": "Aksa Sang Strategis",
+   "avatar": 1,
+   "persona": "cheerful",
+   "ai": {
+    "depth": 2,
+    "topK": 6,
+    "blunder": 0.23,
+    "temperature": 0.51,
+    "abilityPolicy": "heuristic",
+    "abilityRate": 0.51,
+    "counterAware": 0,
+    "loadout": "roleAware",
+    "thinkMs": [
+     572,
+     1044
+    ],
+    "timeBudgetMs": 960
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 19,
+   "world": 2,
+   "boss": false,
+   "name": "Raka Sang Perisai",
+   "avatar": 8,
+   "persona": "shy",
+   "ai": {
+    "depth": 2,
+    "topK": 6,
+    "blunder": 0.22,
+    "temperature": 0.48,
+    "abilityPolicy": "heuristic",
+    "abilityRate": 0.53,
+    "counterAware": 0,
+    "loadout": "roleAware",
+    "thinkMs": [
+     576,
+     1052
+    ],
+    "timeBudgetMs": 1005
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 20,
+   "world": 2,
+   "boss": true,
+   "name": "Fajar Si Licik",
+   "avatar": 6,
+   "persona": "calm",
+   "ai": {
+    "depth": 2,
+    "topK": 6,
+    "blunder": 0.21,
+    "temperature": 0.45,
+    "abilityPolicy": "heuristic",
+    "abilityRate": 0.54,
+    "counterAware": 0,
+    "loadout": "roleAware",
+    "thinkMs": [
+     580,
+     1060
+    ],
+    "timeBudgetMs": 1050
+   },
+   "modifiers": {
+    "botHpMult": 1.05
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 21,
+   "world": 3,
+   "boss": false,
+   "name": "Gilang Si Licik",
+   "avatar": 4,
+   "persona": "arrogant",
+   "ai": {
+    "depth": 2,
+    "topK": 6,
+    "blunder": 0.19,
+    "temperature": 0.42,
+    "abilityPolicy": "heuristic",
+    "abilityRate": 0.56,
+    "counterAware": 0,
+    "loadout": "roleAware",
+    "thinkMs": [
+     584,
+     1068
+    ],
+    "timeBudgetMs": 1095
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 22,
+   "world": 3,
+   "boss": false,
+   "name": "Cahya Sang Penjelajah",
+   "avatar": 2,
+   "persona": "calm",
+   "ai": {
+    "depth": 2,
+    "topK": 7,
+    "blunder": 0.18,
+    "temperature": 0.39,
+    "abilityPolicy": "heuristic",
+    "abilityRate": 0.57,
+    "counterAware": 0,
+    "loadout": "roleAware",
+    "thinkMs": [
+     588,
+     1076
+    ],
+    "timeBudgetMs": 1140
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 23,
+   "world": 3,
+   "boss": false,
+   "name": "Galih Si Keras Kepala",
+   "avatar": 9,
+   "persona": "calm",
+   "ai": {
+    "depth": 2,
+    "topK": 7,
+    "blunder": 0.17,
+    "temperature": 0.36,
+    "abilityPolicy": "heuristic",
+    "abilityRate": 0.59,
+    "counterAware": 0,
+    "loadout": "roleAware",
+    "thinkMs": [
+     592,
+     1084
+    ],
+    "timeBudgetMs": 1185
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 24,
+   "world": 3,
+   "boss": false,
+   "name": "Indra Si Keras Kepala",
+   "avatar": 7,
+   "persona": "cheerful",
+   "ai": {
+    "depth": 2,
+    "topK": 7,
+    "blunder": 0.16,
+    "temperature": 0.34,
+    "abilityPolicy": "heuristic",
+    "abilityRate": 0.6,
+    "counterAware": 0,
+    "loadout": "roleAware",
+    "thinkMs": [
+     596,
+     1092
+    ],
+    "timeBudgetMs": 1230
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 25,
+   "world": 3,
+   "boss": false,
+   "name": "Yudha Si Gesit",
+   "avatar": 5,
+   "persona": "arrogant",
+   "ai": {
+    "depth": 2,
+    "topK": 7,
+    "blunder": 0.15,
+    "temperature": 0.31,
+    "abilityPolicy": "heuristic",
+    "abilityRate": 0.62,
+    "counterAware": 0,
+    "loadout": "roleAware",
+    "thinkMs": [
+     600,
+     1100
+    ],
+    "timeBudgetMs": 1275
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 26,
+   "world": 3,
+   "boss": false,
+   "name": "Dimas Si Teliti",
+   "avatar": 3,
+   "persona": "shy",
+   "ai": {
+    "depth": 2,
+    "topK": 7,
+    "blunder": 0.14,
+    "temperature": 0.29,
+    "abilityPolicy": "heuristic",
+    "abilityRate": 0.63,
+    "counterAware": 0,
+    "loadout": "roleAware",
+    "thinkMs": [
+     604,
+     1108
+    ],
+    "timeBudgetMs": 1320
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 27,
+   "world": 3,
+   "boss": false,
+   "name": "Ratri Si Teliti",
+   "avatar": 1,
+   "persona": "cheerful",
+   "ai": {
+    "depth": 2,
+    "topK": 7,
+    "blunder": 0.13,
+    "temperature": 0.26,
+    "abilityPolicy": "heuristic",
+    "abilityRate": 0.65,
+    "counterAware": 0,
+    "loadout": "roleAware",
+    "thinkMs": [
+     608,
+     1116
+    ],
+    "timeBudgetMs": 1365
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 28,
+   "world": 3,
+   "boss": false,
+   "name": "Tirta Sang Penjaga",
+   "avatar": 8,
+   "persona": "shy",
+   "ai": {
+    "depth": 2,
+    "topK": 8,
+    "blunder": 0.12,
+    "temperature": 0.24,
+    "abilityPolicy": "heuristic",
+    "abilityRate": 0.66,
+    "counterAware": 0,
+    "loadout": "roleAware",
+    "thinkMs": [
+     612,
+     1124
+    ],
+    "timeBudgetMs": 1410
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 29,
+   "world": 3,
+   "boss": false,
+   "name": "Jaka Sang Penjelajah",
+   "avatar": 6,
+   "persona": "calm",
+   "ai": {
+    "depth": 2,
+    "topK": 8,
+    "blunder": 0.12,
+    "temperature": 0.22,
+    "abilityPolicy": "heuristic",
+    "abilityRate": 0.68,
+    "counterAware": 0,
+    "loadout": "roleAware",
+    "thinkMs": [
+     616,
+     1132
+    ],
+    "timeBudgetMs": 1455
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 30,
+   "world": 3,
+   "boss": true,
+   "name": "Mentari Sang Penjelajah",
+   "avatar": 8,
+   "persona": "shy",
+   "ai": {
+    "depth": 2,
+    "topK": 8,
+    "blunder": 0.11,
+    "temperature": 0.2,
+    "abilityPolicy": "heuristic",
+    "abilityRate": 0.69,
+    "counterAware": 0,
+    "loadout": "roleAware",
+    "thinkMs": [
+     620,
+     1140
+    ],
+    "timeBudgetMs": 1500
+   },
+   "modifiers": {
+    "botHpMult": 1.05
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 31,
+   "world": 4,
+   "boss": false,
+   "name": "Reksa Sang Pengembara",
+   "avatar": 2,
+   "persona": "calm",
+   "ai": {
+    "depth": 2,
+    "topK": 8,
+    "blunder": 0.1,
+    "temperature": 0.18,
+    "abilityPolicy": "counterAware",
+    "abilityRate": 0.71,
+    "counterAware": 0,
+    "loadout": "counterPick",
+    "thinkMs": [
+     624,
+     1148
+    ],
+    "timeBudgetMs": 1545
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 32,
+   "world": 4,
+   "boss": false,
+   "name": "Arga Sang Strategis",
+   "avatar": 9,
+   "persona": "calm",
+   "ai": {
+    "depth": 2,
+    "topK": 8,
+    "blunder": 0.09,
+    "temperature": 0.16,
+    "abilityPolicy": "counterAware",
+    "abilityRate": 0.72,
+    "counterAware": 0.07,
+    "loadout": "counterPick",
+    "thinkMs": [
+     628,
+     1156
+    ],
+    "timeBudgetMs": 1590
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 33,
+   "world": 4,
+   "boss": false,
+   "name": "Tantri Sang Strategis",
+   "avatar": 7,
+   "persona": "cheerful",
+   "ai": {
+    "depth": 3,
+    "topK": 9,
+    "blunder": 0.08,
+    "temperature": 0.14,
+    "abilityPolicy": "counterAware",
+    "abilityRate": 0.74,
+    "counterAware": 0.13,
+    "loadout": "counterPick",
+    "thinkMs": [
+     632,
+     1164
+    ],
+    "timeBudgetMs": 1635
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 34,
+   "world": 4,
+   "boss": false,
+   "name": "Bagas Sang Pemburu",
+   "avatar": 5,
+   "persona": "arrogant",
+   "ai": {
+    "depth": 3,
+    "topK": 9,
+    "blunder": 0.08,
+    "temperature": 0.13,
+    "abilityPolicy": "counterAware",
+    "abilityRate": 0.76,
+    "counterAware": 0.2,
+    "loadout": "counterPick",
+    "thinkMs": [
+     636,
+     1172
+    ],
+    "timeBudgetMs": 1680
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 35,
+   "world": 4,
+   "boss": false,
+   "name": "Bima Sang Penjaga",
+   "avatar": 3,
+   "persona": "shy",
+   "ai": {
+    "depth": 3,
+    "topK": 9,
+    "blunder": 0.07,
+    "temperature": 0.11,
+    "abilityPolicy": "counterAware",
+    "abilityRate": 0.77,
+    "counterAware": 0.27,
+    "loadout": "counterPick",
+    "thinkMs": [
+     640,
+     1180
+    ],
+    "timeBudgetMs": 1725
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 36,
+   "world": 4,
+   "boss": false,
+   "name": "Kirana Sang Penjaga",
+   "avatar": 1,
+   "persona": "cheerful",
+   "ai": {
+    "depth": 3,
+    "topK": 9,
+    "blunder": 0.06,
+    "temperature": 0.1,
+    "abilityPolicy": "counterAware",
+    "abilityRate": 0.79,
+    "counterAware": 0.33,
+    "loadout": "counterPick",
+    "thinkMs": [
+     644,
+     1188
+    ],
+    "timeBudgetMs": 1770
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 37,
+   "world": 4,
+   "boss": false,
+   "name": "Aksa Si Pemberani",
+   "avatar": 8,
+   "persona": "shy",
+   "ai": {
+    "depth": 3,
+    "topK": 9,
+    "blunder": 0.05,
+    "temperature": 0.08,
+    "abilityPolicy": "counterAware",
+    "abilityRate": 0.8,
+    "counterAware": 0.4,
+    "loadout": "counterPick",
+    "thinkMs": [
+     648,
+     1196
+    ],
+    "timeBudgetMs": 1815
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 38,
+   "world": 4,
+   "boss": false,
+   "name": "Raka Si Keras Kepala",
+   "avatar": 6,
+   "persona": "calm",
+   "ai": {
+    "depth": 3,
+    "topK": 10,
+    "blunder": 0.05,
+    "temperature": 0.07,
+    "abilityPolicy": "counterAware",
+    "abilityRate": 0.82,
+    "counterAware": 0.47,
+    "loadout": "counterPick",
+    "thinkMs": [
+     652,
+     1204
+    ],
+    "timeBudgetMs": 1860
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 39,
+   "world": 4,
+   "boss": false,
+   "name": "Wulan Si Keras Kepala",
+   "avatar": 4,
+   "persona": "arrogant",
+   "ai": {
+    "depth": 3,
+    "topK": 10,
+    "blunder": 0.04,
+    "temperature": 0.06,
+    "abilityPolicy": "counterAware",
+    "abilityRate": 0.83,
+    "counterAware": 0.53,
+    "loadout": "counterPick",
+    "thinkMs": [
+     656,
+     1212
+    ],
+    "timeBudgetMs": 1905
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 40,
+   "world": 4,
+   "boss": true,
+   "name": "Gilang Si Gesit",
+   "avatar": 9,
+   "persona": "calm",
+   "ai": {
+    "depth": 3,
+    "topK": 10,
+    "blunder": 0.04,
+    "temperature": 0.05,
+    "abilityPolicy": "counterAware",
+    "abilityRate": 0.85,
+    "counterAware": 0.6,
+    "loadout": "counterPick",
+    "thinkMs": [
+     660,
+     1220
+    ],
+    "timeBudgetMs": 1950
+   },
+   "modifiers": {
+    "botHpMult": 1.05
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 41,
+   "world": 5,
+   "boss": false,
+   "name": "Cahya Si Sabar",
+   "avatar": 9,
+   "persona": "calm",
+   "ai": {
+    "depth": 3,
+    "topK": 10,
+    "blunder": 0.03,
+    "temperature": 0.05,
+    "abilityPolicy": "counterAware",
+    "abilityRate": 0.86,
+    "counterAware": 0.64,
+    "loadout": "counterPick",
+    "thinkMs": [
+     664,
+     1228
+    ],
+    "timeBudgetMs": 1995
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 42,
+   "world": 5,
+   "boss": false,
+   "name": "Sinta Sang Pemburu",
+   "avatar": 7,
+   "persona": "cheerful",
+   "ai": {
+    "depth": 3,
+    "topK": 10,
+    "blunder": 0.02,
+    "temperature": 0.05,
+    "abilityPolicy": "counterAware",
+    "abilityRate": 0.88,
+    "counterAware": 0.68,
+    "loadout": "counterPick",
+    "thinkMs": [
+     668,
+     1236
+    ],
+    "timeBudgetMs": 2040
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 43,
+   "world": 5,
+   "boss": false,
+   "name": "Indra Sang Penantang",
+   "avatar": 5,
+   "persona": "arrogant",
+   "ai": {
+    "depth": 3,
+    "topK": 11,
+    "blunder": 0.02,
+    "temperature": 0.05,
+    "abilityPolicy": "counterAware",
+    "abilityRate": 0.89,
+    "counterAware": 0.72,
+    "loadout": "counterPick",
+    "thinkMs": [
+     672,
+     1244
+    ],
+    "timeBudgetMs": 2085
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 44,
+   "world": 5,
+   "boss": false,
+   "name": "Yudha Sang Juru Taktik",
+   "avatar": 3,
+   "persona": "shy",
+   "ai": {
+    "depth": 3,
+    "topK": 11,
+    "blunder": 0.02,
+    "temperature": 0.05,
+    "abilityPolicy": "counterAware",
+    "abilityRate": 0.91,
+    "counterAware": 0.76,
+    "loadout": "counterPick",
+    "thinkMs": [
+     676,
+     1252
+    ],
+    "timeBudgetMs": 2130
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 45,
+   "world": 5,
+   "boss": false,
+   "name": "Ayu Sang Penjelajah",
+   "avatar": 1,
+   "persona": "cheerful",
+   "ai": {
+    "depth": 3,
+    "topK": 11,
+    "blunder": 0.01,
+    "temperature": 0.05,
+    "abilityPolicy": "counterAware",
+    "abilityRate": 0.92,
+    "counterAware": 0.8,
+    "loadout": "counterPick",
+    "thinkMs": [
+     680,
+     1260
+    ],
+    "timeBudgetMs": 2175
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 46,
+   "world": 5,
+   "boss": false,
+   "name": "Ratri Sang Pengembara",
+   "avatar": 8,
+   "persona": "shy",
+   "ai": {
+    "depth": 4,
+    "topK": 11,
+    "blunder": 0.01,
+    "temperature": 0.05,
+    "abilityPolicy": "counterAware",
+    "abilityRate": 0.94,
+    "counterAware": 0.84,
+    "loadout": "counterPick",
+    "thinkMs": [
+     684,
+     1268
+    ],
+    "timeBudgetMs": 2220
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 47,
+   "world": 5,
+   "boss": false,
+   "name": "Tirta Sang Perisai",
+   "avatar": 6,
+   "persona": "calm",
+   "ai": {
+    "depth": 4,
+    "topK": 11,
+    "blunder": 0.01,
+    "temperature": 0.05,
+    "abilityPolicy": "counterAware",
+    "abilityRate": 0.95,
+    "counterAware": 0.88,
+    "loadout": "counterPick",
+    "thinkMs": [
+     688,
+     1276
+    ],
+    "timeBudgetMs": 2265
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 48,
+   "world": 5,
+   "boss": false,
+   "name": "Maya Si Gesit",
+   "avatar": 4,
+   "persona": "arrogant",
+   "ai": {
+    "depth": 4,
+    "topK": 12,
+    "blunder": 0,
+    "temperature": 0.05,
+    "abilityPolicy": "counterAware",
+    "abilityRate": 0.97,
+    "counterAware": 0.92,
+    "loadout": "counterPick",
+    "thinkMs": [
+     692,
+     1284
+    ],
+    "timeBudgetMs": 2310
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 49,
+   "world": 5,
+   "boss": false,
+   "name": "Mentari Si Sabar",
+   "avatar": 2,
+   "persona": "calm",
+   "ai": {
+    "depth": 4,
+    "topK": 12,
+    "blunder": 0,
+    "temperature": 0.05,
+    "abilityPolicy": "counterAware",
+    "abilityRate": 0.98,
+    "counterAware": 0.96,
+    "loadout": "counterPick",
+    "thinkMs": [
+     696,
+     1292
+    ],
+    "timeBudgetMs": 2355
+   },
+   "modifiers": {
+    "botHpMult": 1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  },
+  {
+   "id": 50,
+   "world": 5,
+   "boss": true,
+   "name": "Reksa Si Tenang",
+   "avatar": 10,
+   "persona": "arrogant",
+   "ai": {
+    "depth": 4,
+    "topK": 12,
+    "blunder": 0,
+    "temperature": 0.05,
+    "abilityPolicy": "counterAware",
+    "abilityRate": 1,
+    "counterAware": 1,
+    "loadout": "counterPick",
+    "thinkMs": [
+     700,
+     1300
+    ],
+    "timeBudgetMs": 2400
+   },
+   "modifiers": {
+    "botHpMult": 1.1
+   },
+   "stars": {
+    "two": "kingHpOver50",
+    "three": "turnsMax35_lossMax6"
+   }
+  }
+ ]
+}

@@ -1,0 +1,398 @@
+{
+ "emoji": [
+  "👍",
+  "😂",
+  "😮",
+  "😅",
+  "😡",
+  "🤔",
+  "👏",
+  "🔥",
+  "😴",
+  "🙏",
+  "💀",
+  "🫡"
+ ],
+ "groups": [
+  {
+   "id": "greet",
+   "label": {
+    "id": "Salam",
+    "en": "Greetings"
+   },
+   "msgs": [
+    {
+     "id": "Halo, semoga beruntung!",
+     "en": "Hello, good luck!"
+    },
+    {
+     "id": "Ayo mulai!",
+     "en": "Let's begin!"
+    },
+    {
+     "id": "Salam kenal!",
+     "en": "Nice to meet you!"
+    },
+    {
+     "id": "Siap bertarung?",
+     "en": "Ready to fight?"
+    }
+   ]
+  },
+  {
+   "id": "praise",
+   "label": {
+    "id": "Pujian",
+    "en": "Praise"
+   },
+   "msgs": [
+    {
+     "id": "Langkah bagus!",
+     "en": "Nice move!"
+    },
+    {
+     "id": "Kamu hebat!",
+     "en": "You're good!"
+    },
+    {
+     "id": "Strategi menarik.",
+     "en": "Interesting strategy."
+    },
+    {
+     "id": "Wah, tidak terduga!",
+     "en": "Wow, unexpected!"
+    }
+   ]
+  },
+  {
+   "id": "taunt",
+   "label": {
+    "id": "Ejekan ringan",
+    "en": "Light taunts"
+   },
+   "msgs": [
+    {
+     "id": "Sudah menyerah?",
+     "en": "Giving up?"
+    },
+    {
+     "id": "Aku masih santai.",
+     "en": "I'm just warming up."
+    },
+    {
+     "id": "Coba lagi, ya.",
+     "en": "Try again."
+    },
+    {
+     "id": "Itu saja?",
+     "en": "Is that all?"
+    }
+   ]
+  },
+  {
+   "id": "oops",
+   "label": {
+    "id": "Oops",
+    "en": "Oops"
+   },
+   "msgs": [
+    {
+     "id": "Ups, salah langkah.",
+     "en": "Oops, my bad."
+    },
+    {
+     "id": "Aduh!",
+     "en": "Ouch!"
+    },
+    {
+     "id": "Tidak sengaja...",
+     "en": "Didn't mean to..."
+    },
+    {
+     "id": "Hmm, hitungan meleset.",
+     "en": "Miscalculated."
+    }
+   ]
+  },
+  {
+   "id": "cheer",
+   "label": {
+    "id": "Semangat",
+    "en": "Encouragement"
+   },
+   "msgs": [
+    {
+     "id": "Semangat!",
+     "en": "Keep going!"
+    },
+    {
+     "id": "Jangan menyerah!",
+     "en": "Don't give up!"
+    },
+    {
+     "id": "Pertandingan seru!",
+     "en": "Great match!"
+    },
+    {
+     "id": "Tinggal sedikit lagi!",
+     "en": "Almost there!"
+    }
+   ]
+  },
+  {
+   "id": "gg",
+   "label": {
+    "id": "GG",
+    "en": "GG"
+   },
+   "msgs": [
+    {
+     "id": "GG!",
+     "en": "GG!"
+    },
+    {
+     "id": "Terima kasih sudah bermain.",
+     "en": "Thanks for playing."
+    },
+    {
+     "id": "Rematch?",
+     "en": "Rematch?"
+    },
+    {
+     "id": "Permainan bagus!",
+     "en": "Well played!"
+    }
+   ]
+  }
+ ],
+ "botLines": {
+  "greet": [
+   {
+    "id": "Halo, semoga beruntung!",
+    "en": "Hello, good luck!"
+   },
+   {
+    "id": "Ayo mulai!",
+    "en": "Let's begin!"
+   },
+   {
+    "id": "Salam kenal!",
+    "en": "Nice to meet you!"
+   },
+   {
+    "id": "Siap bertarung?",
+    "en": "Ready to fight?"
+   }
+  ],
+  "praise": [
+   {
+    "id": "Langkah bagus!",
+    "en": "Nice move!"
+   },
+   {
+    "id": "Kamu hebat!",
+    "en": "You're good!"
+   },
+   {
+    "id": "Strategi menarik.",
+    "en": "Interesting strategy."
+   },
+   {
+    "id": "Wah, tidak terduga!",
+    "en": "Wow, unexpected!"
+   }
+  ],
+  "taunt": [
+   {
+    "id": "Sudah menyerah?",
+    "en": "Giving up?"
+   },
+   {
+    "id": "Aku masih santai.",
+    "en": "I'm just warming up."
+   },
+   {
+    "id": "Coba lagi, ya.",
+    "en": "Try again."
+   },
+   {
+    "id": "Itu saja?",
+    "en": "Is that all?"
+   }
+  ],
+  "oops": [
+   {
+    "id": "Ups, salah langkah.",
+    "en": "Oops, my bad."
+   },
+   {
+    "id": "Aduh!",
+    "en": "Ouch!"
+   },
+   {
+    "id": "Tidak sengaja...",
+    "en": "Didn't mean to..."
+   },
+   {
+    "id": "Hmm, hitungan meleset.",
+    "en": "Miscalculated."
+   }
+  ],
+  "cheer": [
+   {
+    "id": "Semangat!",
+    "en": "Keep going!"
+   },
+   {
+    "id": "Jangan menyerah!",
+    "en": "Don't give up!"
+   },
+   {
+    "id": "Pertandingan seru!",
+    "en": "Great match!"
+   },
+   {
+    "id": "Tinggal sedikit lagi!",
+    "en": "Almost there!"
+   }
+  ],
+  "gg": [
+   {
+    "id": "GG!",
+    "en": "GG!"
+   },
+   {
+    "id": "Terima kasih sudah bermain.",
+    "en": "Thanks for playing."
+   },
+   {
+    "id": "Rematch?",
+    "en": "Rematch?"
+   },
+   {
+    "id": "Permainan bagus!",
+    "en": "Well played!"
+   }
+  ],
+  "confident": [
+   {
+    "id": "Ini mudah.",
+    "en": "This is easy."
+   },
+   {
+    "id": "Satu lagi tumbang.",
+    "en": "Another one down."
+   },
+   {
+    "id": "Kamu terpojok.",
+    "en": "You're cornered."
+   }
+  ],
+  "shock": [
+   {
+    "id": "Eh?!",
+    "en": "Huh?!"
+   },
+   {
+    "id": "Tidak kusangka!",
+    "en": "Didn't see that coming!"
+   },
+   {
+    "id": "Wah!",
+    "en": "Whoa!"
+   }
+  ],
+  "tense": [
+   {
+    "id": "Ini menegangkan...",
+    "en": "This is tense..."
+   },
+   {
+    "id": "Raja dalam bahaya!",
+    "en": "King in danger!"
+   },
+   {
+    "id": "Fokus, fokus.",
+    "en": "Focus."
+   }
+  ]
+ },
+ "persona": {
+  "cheerful": {
+   "suf": " 😄"
+  },
+  "arrogant": {
+   "pre": "Hmph. ",
+   "suf": ""
+  },
+  "calm": {
+   "suf": ""
+  },
+  "shy": {
+   "pre": "...",
+   "suf": ""
+  }
+ },
+ "triggers": [
+  {
+   "event": "matchStart",
+   "cats": [
+    "greet"
+   ],
+   "p": 1.0
+  },
+  {
+   "event": "botKill",
+   "cats": [
+    "confident",
+    "taunt"
+   ],
+   "p": 0.5
+  },
+  {
+   "event": "botLoss",
+   "cats": [
+    "shock",
+    "oops"
+   ],
+   "p": 0.5
+  },
+  {
+   "event": "playerPromote",
+   "cats": [
+    "praise",
+    "shock"
+   ],
+   "p": 0.4
+  },
+  {
+   "event": "playerEmoji",
+   "cats": [
+    "emoji"
+   ],
+   "p": 0.6
+  },
+  {
+   "event": "playerCounter",
+   "cats": [
+    "shock"
+   ],
+   "p": 0.4
+  },
+  {
+   "event": "kingLow",
+   "cats": [
+    "tense",
+    "cheer"
+   ],
+   "p": 0.5
+  },
+  {
+   "event": "matchEnd",
+   "cats": [
+    "gg"
+   ],
+   "p": 1.0
+  }
+ ]
+}

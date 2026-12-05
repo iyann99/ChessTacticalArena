@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="white rook">
+  <defs>
+    <linearGradient id="white-rook-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4E9CC"/>
+      <stop offset="0.58" stop-color="#C5A96C"/>
+      <stop offset="1" stop-color="#F4E9CC"/>
+    </linearGradient>
+    <filter id="white-rook-sh" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+      <feOffset dy="2"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .white-rook-body{fill:url(#white-rook-metal);stroke:#725B36;stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round}
+    .white-rook-detail{fill:none;stroke:#A8864B;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .white-rook-eye{fill:#3E3527;stroke:#725B36;stroke-width:1.5}
+    .white-rook-crown{fill:#C5A96C;stroke:#725B36;stroke-width:2.5}
+  </style>
+  <g class="halo" fill="#141A28" stroke="#141A28" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" opacity=".6"><path d="M34 23h15v12h10V23h10v12h10V23h15v25l-8 8v31H42V56l-8-8z"/><path d="M42 87h44l10 20H32zM25 108h78v10H25z"/></g>
+  <g class="white-rook-body" filter="url(#white-rook-sh)">
+      <path d="M34 23h15v12h10V23h10v12h10V23h15v25l-8 8v31H42V56l-8-8z"/>
+      <path d="M42 87h44l10 20H32zM25 108h78v10H25z"/>
+      <path class="white-rook-detail" d="M43 61h42M48 72h32M46 96h36"/>
+    </g>
+</svg>

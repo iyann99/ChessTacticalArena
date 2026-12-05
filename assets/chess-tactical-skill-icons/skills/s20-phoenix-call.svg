@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="S20 Phoenix Call">
+  <title>S20 Phoenix Call</title>
+  <defs>
+    <linearGradient id="s20-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#273244"/>
+      <stop offset="1" stop-color="#101722"/>
+    </linearGradient>
+    <filter id="s20-sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2"/>
+      <feOffset dy="2"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".25"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <circle cx="64" cy="64" r="59" fill="url(#s20-bg)" stroke="#D5B36A" stroke-width="3"/>
+  <circle cx="64" cy="64" r="51" fill="none" stroke="#D5B36A" stroke-opacity=".28" stroke-width="1.5"/>
+  <g fill="none" stroke="#F1E7D1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" filter="url(#s20-sh)">
+    <g transform="translate(64 66) scale(.8) translate(-64 -64)"><path d="M60 72C40 72 22 58 14 32c20 0 38 8 46 28"/><path d="M68 72C88 72 106 58 114 32c-20 0-38 8-46 28"/><path d="M64 26c11 16 18 32 10 52-4 8-16 8-20 0-8-20-1-36 10-52z"/><path d="M64 90l-10 20M64 90l10 20M64 90v22"/></g>
+  </g>
+  <path d="M64 7l3 7-3 7-3-7z" fill="#D5B36A"/>
+</svg>

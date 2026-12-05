@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Status Redirect">
+  <title>Status Redirect</title>
+  <circle cx="64" cy="64" r="58" fill="#4A9E9A"/>
+  <circle cx="64" cy="64" r="58" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="4"/>
+  <g fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M34 42H80a20 20 0 0 1 0 40H52"/><path d="M62 68L48 82l14 14"/>
+  </g>
+</svg>

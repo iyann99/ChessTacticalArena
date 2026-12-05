@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="white paladin">
+  <defs>
+    <linearGradient id="paladin-white-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4E9CC"/>
+      <stop offset="0.58" stop-color="#C5A96C"/>
+      <stop offset="1" stop-color="#F4E9CC"/>
+    </linearGradient>
+    <filter id="paladin-white-sh" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+      <feOffset dy="2"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .paladin-white-body{fill:url(#paladin-white-metal);stroke:#725B36;stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round}
+    .paladin-white-detail{fill:none;stroke:#A8864B;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .paladin-white-eye{fill:#3E3527;stroke:#725B36;stroke-width:1.5}
+    .paladin-white-crown{fill:#C5A96C;stroke:#725B36;stroke-width:2.5}
+  </style>
+  <ellipse cx="64" cy="116" rx="58" ry="10" fill="#E0B84C" opacity=".65"/>
+  <path d="M4 58H40V92C40 105 28 112 22 116C16 112 4 105 4 92Z" fill="#EBDCA8" stroke="#8A6B22" stroke-width="3" stroke-linejoin="round"/><path d="M22 64V108M10 80H34" stroke="#C0392B" stroke-width="5" stroke-linecap="round"/>
+  <g class="halo" fill="#141A28" stroke="#141A28" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" opacity=".6"><path d="M34 23h15v12h10V23h10v12h10V23h15v25l-8 8v31H42V56l-8-8z"/><path d="M42 87h44l10 20H32zM25 108h78v10H25z"/></g>
+  <g class="paladin-white-body" filter="url(#paladin-white-sh)">
+      <path d="M34 23h15v12h10V23h10v12h10V23h15v25l-8 8v31H42V56l-8-8z"/>
+      <path d="M42 87h44l10 20H32zM25 108h78v10H25z"/>
+      <path class="paladin-white-detail" d="M43 61h42M48 72h32M46 96h36"/>
+    </g>
+<g transform="translate(108 104)"><circle r="13" fill="#10161F" stroke="#E0B84C" stroke-width="3"/><g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" transform="scale(.85)"><path d="M-6 -8h12v8c0 5-4 8-6 10c-2-2-6-5-6-10z" stroke="#F0C94B"/></g></g>
+</svg>

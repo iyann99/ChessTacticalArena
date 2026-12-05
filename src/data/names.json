@@ -1,0 +1,472 @@
+{
+ "entries": [
+  {
+   "name": "Raka",
+   "title": "Sang Penjaga"
+  },
+  {
+   "name": "Raka",
+   "title": "Sang Perisai"
+  },
+  {
+   "name": "Raka",
+   "title": "Si Keras Kepala"
+  },
+  {
+   "name": "Dewi",
+   "title": "Sang Pemburu"
+  },
+  {
+   "name": "Dewi",
+   "title": "Si Bayangan"
+  },
+  {
+   "name": "Dewi",
+   "title": "Sang Penjelajah"
+  },
+  {
+   "name": "Bima",
+   "title": "Si Gesit"
+  },
+  {
+   "name": "Bima",
+   "title": "Sang Juru Taktik"
+  },
+  {
+   "name": "Bima",
+   "title": "Sang Penjaga"
+  },
+  {
+   "name": "Laras",
+   "title": "Sang Pengembara"
+  },
+  {
+   "name": "Laras",
+   "title": "Si Tenang"
+  },
+  {
+   "name": "Laras",
+   "title": "Sang Pemburu"
+  },
+  {
+   "name": "Arga",
+   "title": "Sang Penjelajah"
+  },
+  {
+   "name": "Arga",
+   "title": "Si Sabar"
+  },
+  {
+   "name": "Arga",
+   "title": "Sang Strategis"
+  },
+  {
+   "name": "Sekar",
+   "title": "Sang Penjaga"
+  },
+  {
+   "name": "Sekar",
+   "title": "Sang Perisai"
+  },
+  {
+   "name": "Sekar",
+   "title": "Si Keras Kepala"
+  },
+  {
+   "name": "Jaka",
+   "title": "Sang Pemburu"
+  },
+  {
+   "name": "Jaka",
+   "title": "Si Bayangan"
+  },
+  {
+   "name": "Jaka",
+   "title": "Sang Penjelajah"
+  },
+  {
+   "name": "Maya",
+   "title": "Si Gesit"
+  },
+  {
+   "name": "Maya",
+   "title": "Sang Juru Taktik"
+  },
+  {
+   "name": "Maya",
+   "title": "Sang Penjaga"
+  },
+  {
+   "name": "Dimas",
+   "title": "Si Keras Kepala"
+  },
+  {
+   "name": "Dimas",
+   "title": "Sang Penantang"
+  },
+  {
+   "name": "Dimas",
+   "title": "Si Teliti"
+  },
+  {
+   "name": "Ayu",
+   "title": "Sang Penjelajah"
+  },
+  {
+   "name": "Ayu",
+   "title": "Si Sabar"
+  },
+  {
+   "name": "Ayu",
+   "title": "Sang Strategis"
+  },
+  {
+   "name": "Galih",
+   "title": "Sang Penjaga"
+  },
+  {
+   "name": "Galih",
+   "title": "Sang Perisai"
+  },
+  {
+   "name": "Galih",
+   "title": "Si Keras Kepala"
+  },
+  {
+   "name": "Sinta",
+   "title": "Sang Pemburu"
+  },
+  {
+   "name": "Sinta",
+   "title": "Si Bayangan"
+  },
+  {
+   "name": "Sinta",
+   "title": "Sang Penjelajah"
+  },
+  {
+   "name": "Fajar",
+   "title": "Sang Strategis"
+  },
+  {
+   "name": "Fajar",
+   "title": "Si Pemberani"
+  },
+  {
+   "name": "Fajar",
+   "title": "Si Licik"
+  },
+  {
+   "name": "Wulan",
+   "title": "Si Keras Kepala"
+  },
+  {
+   "name": "Wulan",
+   "title": "Sang Penantang"
+  },
+  {
+   "name": "Wulan",
+   "title": "Si Teliti"
+  },
+  {
+   "name": "Bayu",
+   "title": "Sang Penjelajah"
+  },
+  {
+   "name": "Bayu",
+   "title": "Si Sabar"
+  },
+  {
+   "name": "Bayu",
+   "title": "Sang Strategis"
+  },
+  {
+   "name": "Kirana",
+   "title": "Sang Penjaga"
+  },
+  {
+   "name": "Kirana",
+   "title": "Sang Perisai"
+  },
+  {
+   "name": "Kirana",
+   "title": "Si Keras Kepala"
+  },
+  {
+   "name": "Surya",
+   "title": "Si Teliti"
+  },
+  {
+   "name": "Surya",
+   "title": "Sang Pengembara"
+  },
+  {
+   "name": "Surya",
+   "title": "Si Tenang"
+  },
+  {
+   "name": "Tantri",
+   "title": "Sang Strategis"
+  },
+  {
+   "name": "Tantri",
+   "title": "Si Pemberani"
+  },
+  {
+   "name": "Tantri",
+   "title": "Si Licik"
+  },
+  {
+   "name": "Darma",
+   "title": "Si Keras Kepala"
+  },
+  {
+   "name": "Darma",
+   "title": "Sang Penantang"
+  },
+  {
+   "name": "Darma",
+   "title": "Si Teliti"
+  },
+  {
+   "name": "Mentari",
+   "title": "Sang Penjelajah"
+  },
+  {
+   "name": "Mentari",
+   "title": "Si Sabar"
+  },
+  {
+   "name": "Mentari",
+   "title": "Sang Strategis"
+  },
+  {
+   "name": "Wira",
+   "title": "Si Licik"
+  },
+  {
+   "name": "Wira",
+   "title": "Si Gesit"
+  },
+  {
+   "name": "Wira",
+   "title": "Sang Juru Taktik"
+  },
+  {
+   "name": "Ratri",
+   "title": "Si Teliti"
+  },
+  {
+   "name": "Ratri",
+   "title": "Sang Pengembara"
+  },
+  {
+   "name": "Ratri",
+   "title": "Si Tenang"
+  },
+  {
+   "name": "Satria",
+   "title": "Sang Strategis"
+  },
+  {
+   "name": "Satria",
+   "title": "Si Pemberani"
+  },
+  {
+   "name": "Satria",
+   "title": "Si Licik"
+  },
+  {
+   "name": "Indra",
+   "title": "Si Keras Kepala"
+  },
+  {
+   "name": "Indra",
+   "title": "Sang Penantang"
+  },
+  {
+   "name": "Indra",
+   "title": "Si Teliti"
+  },
+  {
+   "name": "Lintang",
+   "title": "Si Tenang"
+  },
+  {
+   "name": "Lintang",
+   "title": "Sang Pemburu"
+  },
+  {
+   "name": "Lintang",
+   "title": "Si Bayangan"
+  },
+  {
+   "name": "Gilang",
+   "title": "Si Licik"
+  },
+  {
+   "name": "Gilang",
+   "title": "Si Gesit"
+  },
+  {
+   "name": "Gilang",
+   "title": "Sang Juru Taktik"
+  },
+  {
+   "name": "Nirmala",
+   "title": "Si Teliti"
+  },
+  {
+   "name": "Nirmala",
+   "title": "Sang Pengembara"
+  },
+  {
+   "name": "Nirmala",
+   "title": "Si Tenang"
+  },
+  {
+   "name": "Aksa",
+   "title": "Sang Strategis"
+  },
+  {
+   "name": "Aksa",
+   "title": "Si Pemberani"
+  },
+  {
+   "name": "Aksa",
+   "title": "Si Licik"
+  },
+  {
+   "name": "Cempaka",
+   "title": "Sang Juru Taktik"
+  },
+  {
+   "name": "Cempaka",
+   "title": "Sang Penjaga"
+  },
+  {
+   "name": "Cempaka",
+   "title": "Sang Perisai"
+  },
+  {
+   "name": "Bagas",
+   "title": "Si Tenang"
+  },
+  {
+   "name": "Bagas",
+   "title": "Sang Pemburu"
+  },
+  {
+   "name": "Bagas",
+   "title": "Si Bayangan"
+  },
+  {
+   "name": "Anjani",
+   "title": "Si Licik"
+  },
+  {
+   "name": "Anjani",
+   "title": "Si Gesit"
+  },
+  {
+   "name": "Anjani",
+   "title": "Sang Juru Taktik"
+  },
+  {
+   "name": "Reksa",
+   "title": "Si Teliti"
+  },
+  {
+   "name": "Reksa",
+   "title": "Sang Pengembara"
+  },
+  {
+   "name": "Reksa",
+   "title": "Si Tenang"
+  },
+  {
+   "name": "Kenanga",
+   "title": "Si Bayangan"
+  },
+  {
+   "name": "Kenanga",
+   "title": "Sang Penjelajah"
+  },
+  {
+   "name": "Kenanga",
+   "title": "Si Sabar"
+  },
+  {
+   "name": "Tirta",
+   "title": "Sang Juru Taktik"
+  },
+  {
+   "name": "Tirta",
+   "title": "Sang Penjaga"
+  },
+  {
+   "name": "Tirta",
+   "title": "Sang Perisai"
+  },
+  {
+   "name": "Melati",
+   "title": "Si Tenang"
+  },
+  {
+   "name": "Melati",
+   "title": "Sang Pemburu"
+  },
+  {
+   "name": "Melati",
+   "title": "Si Bayangan"
+  },
+  {
+   "name": "Yudha",
+   "title": "Si Licik"
+  },
+  {
+   "name": "Yudha",
+   "title": "Si Gesit"
+  },
+  {
+   "name": "Yudha",
+   "title": "Sang Juru Taktik"
+  },
+  {
+   "name": "Banyu",
+   "title": "Sang Perisai"
+  },
+  {
+   "name": "Banyu",
+   "title": "Si Keras Kepala"
+  },
+  {
+   "name": "Banyu",
+   "title": "Sang Penantang"
+  },
+  {
+   "name": "Cahya",
+   "title": "Si Bayangan"
+  },
+  {
+   "name": "Cahya",
+   "title": "Sang Penjelajah"
+  },
+  {
+   "name": "Cahya",
+   "title": "Si Sabar"
+  },
+  {
+   "name": "Pramesti",
+   "title": "Sang Juru Taktik"
+  },
+  {
+   "name": "Pramesti",
+   "title": "Sang Penjaga"
+  },
+  {
+   "name": "Pramesti",
+   "title": "Sang Perisai"
+  }
+ ]
+}

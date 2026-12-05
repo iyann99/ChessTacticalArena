@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Chess Tactical Arena">
+<defs><radialGradient id="maskable-bg" cx=".5" cy=".35" r=".8"><stop offset="0" stop-color="#2E3B52"/><stop offset="1" stop-color="#0E141E"/></radialGradient></defs>
+<rect width="128" height="128" rx="0" fill="url(#maskable-bg)"/>
+<g stroke-linecap="round" stroke-linejoin="round"><path d="M42.1 82.6L96.2 33.2" stroke="#2A3446" stroke-width="5.2"/><path d="M42.1 82.6L96.2 33.2" stroke="#E4EAF2" stroke-width="2.9"/><path d="M33.4 90.6L42.1 82.6" stroke="#2A3446" stroke-width="4.5"/><path d="M33.4 90.6L42.1 82.6" stroke="#6B4A2A" stroke-width="2.5"/><path d="M37.9 77.9L46.4 87.2" stroke="#2A3446" stroke-width="5.2"/><path d="M37.9 77.9L46.4 87.2" stroke="#D5B36A" stroke-width="2.9"/><circle cx="31.8" cy="92.0" r="3.1" fill="#D5B36A" stroke="#2A3446" stroke-width="1.3"/></g><g stroke-linecap="round" stroke-linejoin="round"><path d="M85.9 82.6L31.8 33.2" stroke="#2A3446" stroke-width="5.2"/><path d="M85.9 82.6L31.8 33.2" stroke="#C2D0DE" stroke-width="2.9"/><path d="M94.6 90.6L85.9 82.6" stroke="#2A3446" stroke-width="4.5"/><path d="M94.6 90.6L85.9 82.6" stroke="#6B4A2A" stroke-width="2.5"/><path d="M81.6 87.2L90.1 77.9" stroke="#2A3446" stroke-width="5.2"/><path d="M81.6 87.2L90.1 77.9" stroke="#80B7C8" stroke-width="2.9"/><circle cx="96.2" cy="92.0" r="3.1" fill="#80B7C8" stroke="#2A3446" stroke-width="1.3"/></g>
+<g transform="translate(26.880000000000003 28.880000000000003) scale(0.58)">
+  <defs>
+    <linearGradient id="maskable-wk-metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4E9CC"/>
+      <stop offset="0.58" stop-color="#C5A96C"/>
+      <stop offset="1" stop-color="#F4E9CC"/>
+    </linearGradient>
+    <filter id="maskable-wk-sh" x="-30%" y="-30%" width="160%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/>
+      <feOffset dy="2"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .maskable-wk-body{fill:url(#maskable-wk-metal);stroke:#725B36;stroke-width:3.2;stroke-linejoin:round;stroke-linecap:round}
+    .maskable-wk-detail{fill:none;stroke:#A8864B;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+    .maskable-wk-eye{fill:#3E3527;stroke:#725B36;stroke-width:1.5}
+    .maskable-wk-crown{fill:#C5A96C;stroke:#725B36;stroke-width:2.5}
+  </style>
+  <g class="maskable-wk-body" filter="url(#maskable-wk-sh)">
+      <path d="M57 15h14v17h17v13H71v17H57V45H40V32h17z"/>
+      <path d="M39 67c0-10 11-16 25-16s25 6 25 16v19H39z"/>
+      <path d="M37 87h54l9 20H28zM23 108h82v10H23z"/>
+      <path class="maskable-wk-detail" d="M47 76h34M45 96h38"/>
+    </g>
+</g>
+</svg>

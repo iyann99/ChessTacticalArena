@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 976 976" role="img" aria-label="Sudden death rings">
+<title>Cincin Sudden Death (ring-1 terluar sampai ring-4)</title>
+<defs><pattern id="sd-hz" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="20" height="40" fill="#D9363E" fill-opacity=".34"/></pattern></defs>
+<path id="ring-1" d="M0 0H976V976H0ZM122 122H854V854H122Z" fill-rule="evenodd" fill="url(#sd-hz)" stroke="#D9363E" stroke-opacity="0.85" stroke-width="6"/>
+<path id="ring-2" d="M122 122H854V854H122ZM244 244H732V732H244Z" fill-rule="evenodd" fill="url(#sd-hz)" stroke="#D9363E" stroke-opacity="0.70" stroke-width="6"/>
+<path id="ring-3" d="M244 244H732V732H244ZM366 366H610V610H366Z" fill-rule="evenodd" fill="url(#sd-hz)" stroke="#D9363E" stroke-opacity="0.55" stroke-width="6"/>
+<path id="ring-4" d="M366 366H610V610H366ZM488 488H488V488H488Z" fill-rule="evenodd" fill="url(#sd-hz)" stroke="#D9363E" stroke-opacity="0.40" stroke-width="6"/>
+</svg>

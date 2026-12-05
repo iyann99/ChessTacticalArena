@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Status Buff">
+  <title>Status Buff</title>
+  <circle cx="64" cy="64" r="58" fill="#C9A13B"/>
+  <circle cx="64" cy="64" r="58" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="4"/>
+  <g fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 70l28-28 28 28M36 98l28-28 28 28"/>
+  </g>
+</svg>

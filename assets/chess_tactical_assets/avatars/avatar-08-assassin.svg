@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Avatar Si Topeng">
+  <title>Si Topeng</title>
+  <defs><linearGradient id="av8-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3F5F5A"/><stop offset="1" stop-color="#142624"/></linearGradient>
+  <clipPath id="av8-c"><circle cx="64" cy="64" r="60"/></clipPath></defs>
+  <circle cx="64" cy="64" r="62" fill="url(#av8-bg)"/>
+  <g clip-path="url(#av8-c)"><path d="M14 128C16 100 40 94 64 94s48 6 50 34z" fill="#3F5F5A" stroke="#0008" stroke-width="2"/><path d="M24 104C18 42 40 20 64 20S110 42 104 104z" fill="#1F2D2B" stroke="#0008" stroke-width="2"/><ellipse cx="64" cy="66" rx="30" ry="34" fill="#CDA07E" stroke="#0006" stroke-width="2"/><path d="M42 59l12 4M86 59l-12 4" stroke="#2B2118" stroke-width="3" stroke-linecap="round"/><circle cx="50" cy="66" r="2.8" fill="#2B2118"/><circle cx="78" cy="66" r="2.8" fill="#2B2118"/><path d="M34 74C48 69 80 69 94 74C94 90 82 100 64 100C46 100 34 90 34 74z" fill="#1F2D2B" stroke="#0A1211" stroke-width="2"/><path d="M32 57C32 28 96 28 96 57C86 50 76 46 64 46C52 46 42 50 32 57z" fill="#1F2D2B" stroke="#0A1211" stroke-width="2" stroke-linejoin="round"/><path d="M33 54C48 46 80 46 95 54" fill="none" stroke="#B83B3B" stroke-width="6" stroke-linecap="round"/></g>
+  <circle cx="64" cy="64" r="61" fill="none" stroke="#D5B36A" stroke-width="3"/>
+</svg>

@@ -1,0 +1,375 @@
+{
+  "title": "Chess Tactical Arena Skill Icons",
+  "format": "SVG",
+  "viewBox": "0 0 128 128",
+  "count": 42,
+  "categories": {
+    "basic": 17,
+    "special": 25
+  },
+  "icons": [
+    {
+      "id": "B01",
+      "slug": "quick-slash",
+      "name": "Quick Slash",
+      "file": "skills/b01-quick-slash.svg",
+      "category": "basic"
+    },
+    {
+      "id": "B02",
+      "slug": "heavy-strike",
+      "name": "Heavy Strike",
+      "file": "skills/b02-heavy-strike.svg",
+      "category": "basic"
+    },
+    {
+      "id": "B03",
+      "slug": "energy-shot",
+      "name": "Energy Shot",
+      "file": "skills/b03-energy-shot.svg",
+      "category": "basic"
+    },
+    {
+      "id": "B04",
+      "slug": "dash",
+      "name": "Dash",
+      "file": "skills/b04-dash.svg",
+      "category": "basic"
+    },
+    {
+      "id": "B05",
+      "slug": "dash-strike",
+      "name": "Dash Strike",
+      "file": "skills/b05-dash-strike.svg",
+      "category": "basic"
+    },
+    {
+      "id": "B06",
+      "slug": "shockwave",
+      "name": "Shockwave",
+      "file": "skills/b06-shockwave.svg",
+      "category": "basic"
+    },
+    {
+      "id": "B07",
+      "slug": "guard",
+      "name": "Guard",
+      "file": "skills/b07-guard.svg",
+      "category": "basic"
+    },
+    {
+      "id": "B08",
+      "slug": "barrier",
+      "name": "Barrier",
+      "file": "skills/b08-barrier.svg",
+      "category": "basic"
+    },
+    {
+      "id": "B09",
+      "slug": "heal-pulse",
+      "name": "Heal Pulse",
+      "file": "skills/b09-heal-pulse.svg",
+      "category": "basic"
+    },
+    {
+      "id": "B10",
+      "slug": "evade",
+      "name": "Evade",
+      "file": "skills/b10-evade.svg",
+      "category": "basic"
+    },
+    {
+      "id": "B11",
+      "slug": "hook",
+      "name": "Hook",
+      "file": "skills/b11-hook.svg",
+      "category": "basic"
+    },
+    {
+      "id": "B12",
+      "slug": "breaker-strike",
+      "name": "Breaker Strike",
+      "file": "skills/b12-breaker-strike.svg",
+      "category": "basic"
+    },
+    {
+      "id": "B13",
+      "slug": "spike-trap",
+      "name": "Spike Trap",
+      "file": "skills/b13-spike-trap.svg",
+      "category": "basic"
+    },
+    {
+      "id": "B14",
+      "slug": "cleanse",
+      "name": "Cleanse",
+      "file": "skills/b14-cleanse.svg",
+      "category": "basic"
+    },
+    {
+      "id": "B15",
+      "slug": "wither-mark",
+      "name": "Wither Mark",
+      "file": "skills/b15-wither-mark.svg",
+      "category": "basic"
+    },
+    {
+      "id": "B16",
+      "slug": "mirror-guard",
+      "name": "Mirror Guard",
+      "file": "skills/b16-mirror-guard.svg",
+      "category": "basic"
+    },
+    {
+      "id": "B17",
+      "slug": "smoke-veil",
+      "name": "Smoke Veil",
+      "file": "skills/b17-smoke-veil.svg",
+      "category": "basic"
+    },
+    {
+      "id": "S01",
+      "slug": "phantom-charge",
+      "name": "Phantom Charge",
+      "file": "skills/s01-phantom-charge.svg",
+      "category": "special"
+    },
+    {
+      "id": "S02",
+      "slug": "shadow-step",
+      "name": "Shadow Step",
+      "file": "skills/s02-shadow-step.svg",
+      "category": "special"
+    },
+    {
+      "id": "S03",
+      "slug": "trample",
+      "name": "Trample",
+      "file": "skills/s03-trample.svg",
+      "category": "special"
+    },
+    {
+      "id": "S04",
+      "slug": "shadow-leap",
+      "name": "Shadow Leap",
+      "file": "skills/s04-shadow-leap.svg",
+      "category": "special"
+    },
+    {
+      "id": "S05",
+      "slug": "holy-rift",
+      "name": "Holy Rift",
+      "file": "skills/s05-holy-rift.svg",
+      "category": "special"
+    },
+    {
+      "id": "S06",
+      "slug": "sacred-light",
+      "name": "Sacred Light",
+      "file": "skills/s06-sacred-light.svg",
+      "category": "special"
+    },
+    {
+      "id": "S07",
+      "slug": "divine-barrier",
+      "name": "Divine Barrier",
+      "file": "skills/s07-divine-barrier.svg",
+      "category": "special"
+    },
+    {
+      "id": "S08",
+      "slug": "mend",
+      "name": "Mend",
+      "file": "skills/s08-mend.svg",
+      "category": "special"
+    },
+    {
+      "id": "S09",
+      "slug": "frozen-path",
+      "name": "Frozen Path",
+      "file": "skills/s09-frozen-path.svg",
+      "category": "special"
+    },
+    {
+      "id": "S10",
+      "slug": "fortress",
+      "name": "Fortress",
+      "file": "skills/s10-fortress.svg",
+      "category": "special"
+    },
+    {
+      "id": "S11",
+      "slug": "earthquake",
+      "name": "Earthquake",
+      "file": "skills/s11-earthquake.svg",
+      "category": "special"
+    },
+    {
+      "id": "S12",
+      "slug": "bulwark-wall",
+      "name": "Bulwark Wall",
+      "file": "skills/s12-bulwark-wall.svg",
+      "category": "special"
+    },
+    {
+      "id": "S13",
+      "slug": "anchor-seal",
+      "name": "Anchor Seal",
+      "file": "skills/s13-anchor-seal.svg",
+      "category": "special"
+    },
+    {
+      "id": "S14",
+      "slug": "sacred-guard",
+      "name": "Sacred Guard",
+      "file": "skills/s14-sacred-guard.svg",
+      "category": "special"
+    },
+    {
+      "id": "S15",
+      "slug": "castle-swap",
+      "name": "Castle Swap",
+      "file": "skills/s15-castle-swap.svg",
+      "category": "special"
+    },
+    {
+      "id": "S16",
+      "slug": "execution",
+      "name": "Execution",
+      "file": "skills/s16-execution.svg",
+      "category": "special"
+    },
+    {
+      "id": "S17",
+      "slug": "meteor-strike",
+      "name": "Meteor Strike",
+      "file": "skills/s17-meteor-strike.svg",
+      "category": "special"
+    },
+    {
+      "id": "S18",
+      "slug": "royal-execution",
+      "name": "Royal Execution",
+      "file": "skills/s18-royal-execution.svg",
+      "category": "special"
+    },
+    {
+      "id": "S19",
+      "slug": "time-rewind",
+      "name": "Time Rewind",
+      "file": "skills/s19-time-rewind.svg",
+      "category": "special"
+    },
+    {
+      "id": "S20",
+      "slug": "phoenix-call",
+      "name": "Phoenix Call",
+      "file": "skills/s20-phoenix-call.svg",
+      "category": "special"
+    },
+    {
+      "id": "S21",
+      "slug": "decree-of-silence",
+      "name": "Decree of Silence",
+      "file": "skills/s21-decree-of-silence.svg",
+      "category": "special"
+    },
+    {
+      "id": "S22",
+      "slug": "royal-command",
+      "name": "Royal Command",
+      "file": "skills/s22-royal-command.svg",
+      "category": "special"
+    },
+    {
+      "id": "S23",
+      "slug": "rally",
+      "name": "Rally",
+      "file": "skills/s23-rally.svg",
+      "category": "special"
+    },
+    {
+      "id": "S24",
+      "slug": "last-stand",
+      "name": "Last Stand",
+      "file": "skills/s24-last-stand.svg",
+      "category": "special"
+    },
+    {
+      "id": "S25",
+      "slug": "sanctuary-step",
+      "name": "Sanctuary Step",
+      "file": "skills/s25-sanctuary-step.svg",
+      "category": "special"
+    }
+  ],
+  "statusIcons": [
+    {
+      "id": "guard",
+      "name": "Guard",
+      "type": "buff",
+      "file": "status/status-guard.svg"
+    },
+    {
+      "id": "barrier",
+      "name": "Barrier",
+      "type": "buff",
+      "file": "status/status-barrier.svg"
+    },
+    {
+      "id": "evade",
+      "name": "Evade",
+      "type": "buff",
+      "file": "status/status-evade.svg"
+    },
+    {
+      "id": "smoke",
+      "name": "Smoke Veil",
+      "type": "buff",
+      "file": "status/status-smoke.svg"
+    },
+    {
+      "id": "chill",
+      "name": "Chill",
+      "type": "debuff",
+      "file": "status/status-chill.svg"
+    },
+    {
+      "id": "immobilize",
+      "name": "Immobilize",
+      "type": "debuff",
+      "file": "status/status-immobilize.svg"
+    },
+    {
+      "id": "wither",
+      "name": "Wither",
+      "type": "debuff",
+      "file": "status/status-wither.svg"
+    },
+    {
+      "id": "silence",
+      "name": "Silence",
+      "type": "debuff",
+      "file": "status/status-silence.svg"
+    },
+    {
+      "id": "mark",
+      "name": "Mark",
+      "type": "debuff",
+      "file": "status/status-mark.svg"
+    },
+    {
+      "id": "buff",
+      "name": "Buff",
+      "type": "buff",
+      "file": "status/status-buff.svg"
+    },
+    {
+      "id": "redirect",
+      "name": "Redirect",
+      "type": "buff",
+      "file": "status/status-redirect.svg"
+    }
+  ],
+  "statusCount": 11
+}

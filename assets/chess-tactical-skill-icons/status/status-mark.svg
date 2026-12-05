@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Status Mark">
+  <title>Status Mark</title>
+  <circle cx="64" cy="64" r="58" fill="#C0504A"/>
+  <circle cx="64" cy="64" r="58" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="4"/>
+  <g fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="64" cy="64" r="26"/><circle cx="64" cy="64" r="5" fill="#fff"/><path d="M64 20v20M64 88v20M20 64h20M88 64h20"/>
+  </g>
+</svg>

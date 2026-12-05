@@ -1,0 +1,44 @@
+{
+  "variants": [
+    {
+      "id": "black-knight-white",
+      "base": "white-knight",
+      "file": "variants/black-knight-white.svg"
+    },
+    {
+      "id": "black-knight-black",
+      "base": "black-knight",
+      "file": "variants/black-knight-black.svg"
+    },
+    {
+      "id": "paladin-white",
+      "base": "white-rook",
+      "file": "variants/paladin-white.svg"
+    },
+    {
+      "id": "paladin-black",
+      "base": "black-rook",
+      "file": "variants/paladin-black.svg"
+    },
+    {
+      "id": "frost-bishop-white",
+      "base": "white-bishop",
+      "file": "variants/frost-bishop-white.svg"
+    },
+    {
+      "id": "frost-bishop-black",
+      "base": "black-bishop",
+      "file": "variants/frost-bishop-black.svg"
+    },
+    {
+      "id": "war-queen-white",
+      "base": "white-queen",
+      "file": "variants/war-queen-white.svg"
+    },
+    {
+      "id": "war-queen-black",
+      "base": "black-queen",
+      "file": "variants/war-queen-black.svg"
+    }
+  ]
+}

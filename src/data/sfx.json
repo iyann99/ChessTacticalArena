@@ -1,0 +1,613 @@
+{
+ "_doc": "Recipes override same-named samples. Layers: {sample,rate,gain,delay,enhance} or {synth,...}. 'abilities' maps ability id -> recipe.",
+ "recipes": {
+  "hit_light": [
+   {
+    "sample": "hit_light",
+    "gain": 1.6
+   },
+   {
+    "synth": "thud",
+    "f0": 210,
+    "gain": 0.9
+   }
+  ],
+  "hit_heavy": [
+   {
+    "sample": "hit_heavy",
+    "rate": 2.2,
+    "gain": 1.6
+   },
+   {
+    "sample": "hit_heavy",
+    "gain": 1.0,
+    "enhance": 0.9
+   },
+   {
+    "synth": "thud",
+    "f0": 150,
+    "gain": 1.2
+   },
+   {
+    "synth": "boom",
+    "f0": 95,
+    "dur": 0.45,
+    "gain": 0.8
+   }
+  ],
+  "crit": [
+   {
+    "sample": "crit",
+    "rate": 1.8,
+    "gain": 1.5
+   },
+   {
+    "sample": "hit_heavy",
+    "rate": 2.0,
+    "gain": 1.3
+   },
+   {
+    "synth": "zap",
+    "f0": 2400,
+    "f1": 300,
+    "dur": 0.18,
+    "gain": 0.8
+   },
+   {
+    "synth": "boom",
+    "f0": 110,
+    "dur": 0.5,
+    "gain": 0.9
+   }
+  ],
+  "kill": [
+   {
+    "sample": "kill",
+    "gain": 1.8
+   },
+   {
+    "sample": "hit_heavy",
+    "rate": 2.4,
+    "gain": 1.3
+   },
+   {
+    "synth": "boom",
+    "f0": 90,
+    "dur": 0.8,
+    "gain": 1.1
+   },
+   {
+    "synth": "shatter",
+    "gain": 0.5,
+    "delay": 0.04
+   }
+  ],
+  "area": [
+   {
+    "sample": "area",
+    "rate": 2.6,
+    "gain": 2.0
+   },
+   {
+    "sample": "area",
+    "gain": 0.8,
+    "enhance": 1.0
+   },
+   {
+    "synth": "boom",
+    "f0": 100,
+    "dur": 0.8,
+    "gain": 1.1
+   },
+   {
+    "synth": "crackle",
+    "dur": 0.5,
+    "gain": 0.5
+   }
+  ],
+  "wall": [
+   {
+    "sample": "wall",
+    "rate": 2.2,
+    "gain": 1.8
+   },
+   {
+    "synth": "thud",
+    "f0": 120,
+    "gain": 1.1
+   },
+   {
+    "synth": "rumble",
+    "dur": 0.5,
+    "gain": 0.6
+   }
+  ],
+  "sudden_death": [
+   {
+    "sample": "sudden_death",
+    "gain": 1.7
+   },
+   {
+    "synth": "rumble",
+    "dur": 1.4,
+    "gain": 1.4
+   },
+   {
+    "synth": "boom",
+    "f0": 70,
+    "dur": 1.1,
+    "gain": 1.3
+   },
+   {
+    "synth": "zap",
+    "f0": 1200,
+    "f1": 120,
+    "dur": 0.5,
+    "gain": 0.6
+   }
+  ],
+  "slash": [
+   {
+    "sample": "slash",
+    "gain": 1.0
+   },
+   {
+    "synth": "whoosh",
+    "from": 900,
+    "to": 5200,
+    "dur": 0.18,
+    "gain": 0.9
+   }
+  ],
+  "projectile": [
+   {
+    "sample": "projectile",
+    "gain": 1.1
+   },
+   {
+    "synth": "zap",
+    "f0": 2600,
+    "f1": 500,
+    "dur": 0.2,
+    "gain": 0.5
+   }
+  ],
+  "dash": [
+   {
+    "synth": "whoosh",
+    "from": 300,
+    "to": 3400,
+    "dur": 0.28,
+    "gain": 1.3
+   },
+   {
+    "sample": "dash",
+    "gain": 0.8
+   }
+  ],
+  "evade": [
+   {
+    "synth": "whoosh",
+    "from": 2800,
+    "to": 600,
+    "dur": 0.3,
+    "gain": 1.5
+   },
+   {
+    "synth": "chime",
+    "f0": 880,
+    "dur": 0.4,
+    "gain": 1.1
+   },
+   {
+    "sample": "dash",
+    "gain": 0.5,
+    "rate": 1.4
+   }
+  ],
+  "smoke": [
+   {
+    "synth": "hiss",
+    "dur": 0.7,
+    "f0": 2500,
+    "gain": 1.5
+   },
+   {
+    "synth": "whoosh",
+    "from": 200,
+    "to": 900,
+    "dur": 0.6,
+    "gain": 0.9
+   }
+  ],
+  "shockwave": [
+   {
+    "sample": "area",
+    "rate": 2.8,
+    "gain": 1.7
+   },
+   {
+    "synth": "boom",
+    "f0": 130,
+    "dur": 0.55,
+    "gain": 1.0
+   },
+   {
+    "synth": "whoosh",
+    "from": 300,
+    "to": 2200,
+    "dur": 0.25,
+    "gain": 0.5
+   }
+  ],
+  "trample": [
+   {
+    "synth": "thud",
+    "f0": 130,
+    "gain": 1.2
+   },
+   {
+    "synth": "thud",
+    "f0": 160,
+    "gain": 1.0,
+    "delay": 0.09
+   },
+   {
+    "sample": "area",
+    "rate": 3.0,
+    "gain": 1.2,
+    "delay": 0.05
+   },
+   {
+    "synth": "rumble",
+    "dur": 0.5,
+    "gain": 0.6
+   }
+  ],
+  "earthquake": [
+   {
+    "synth": "rumble",
+    "dur": 1.6,
+    "gain": 1.2
+   },
+   {
+    "sample": "area",
+    "rate": 2.4,
+    "gain": 1.6
+   },
+   {
+    "synth": "crackle",
+    "dur": 1.0,
+    "gain": 0.6,
+    "delay": 0.1
+   },
+   {
+    "synth": "boom",
+    "f0": 80,
+    "dur": 1.0,
+    "gain": 1.0
+   }
+  ],
+  "meteor": [
+   {
+    "synth": "whoosh",
+    "from": 3200,
+    "to": 240,
+    "dur": 0.55,
+    "gain": 0.8
+   },
+   {
+    "synth": "boom",
+    "f0": 120,
+    "dur": 1.2,
+    "gain": 1.3,
+    "delay": 0.5
+   },
+   {
+    "sample": "area",
+    "rate": 2.4,
+    "gain": 2.0,
+    "delay": 0.5
+   },
+   {
+    "sample": "hit_heavy",
+    "rate": 2.0,
+    "gain": 1.5,
+    "delay": 0.5
+   },
+   {
+    "synth": "rumble",
+    "dur": 1.6,
+    "gain": 0.9,
+    "delay": 0.52
+   },
+   {
+    "synth": "crackle",
+    "dur": 1.4,
+    "gain": 0.6,
+    "delay": 0.55
+   }
+  ],
+  "frost": [
+   {
+    "synth": "shatter",
+    "gain": 1.6
+   },
+   {
+    "synth": "chime",
+    "f0": 1320,
+    "dur": 0.5,
+    "gain": 0.9
+   },
+   {
+    "synth": "whoosh",
+    "from": 4200,
+    "to": 900,
+    "dur": 0.35,
+    "gain": 0.8
+   }
+  ],
+  "holy": [
+   {
+    "synth": "chime",
+    "f0": 740,
+    "dur": 0.9,
+    "gain": 0.9
+   },
+   {
+    "synth": "zap",
+    "f0": 3200,
+    "f1": 900,
+    "dur": 0.35,
+    "gain": 0.5
+   },
+   {
+    "sample": "projectile",
+    "gain": 0.8
+   }
+  ],
+  "heal": [
+   {
+    "sample": "heal",
+    "gain": 1.0
+   },
+   {
+    "synth": "chime",
+    "f0": 560,
+    "dur": 0.8,
+    "gain": 0.6
+   }
+  ],
+  "buff": [
+   {
+    "sample": "buff",
+    "gain": 1.1
+   },
+   {
+    "synth": "chime",
+    "f0": 700,
+    "dur": 0.6,
+    "gain": 0.5
+   }
+  ],
+  "debuff": [
+   {
+    "sample": "debuff",
+    "gain": 1.2
+   },
+   {
+    "synth": "zap",
+    "f0": 500,
+    "f1": 90,
+    "dur": 0.35,
+    "gain": 0.5
+   }
+  ],
+  "mark": [
+   {
+    "synth": "zap",
+    "f0": 2200,
+    "f1": 700,
+    "dur": 0.12,
+    "gain": 0.7
+   },
+   {
+    "synth": "chime",
+    "f0": 1100,
+    "dur": 0.35,
+    "gain": 0.5
+   }
+  ],
+  "silence": [
+   {
+    "sample": "debuff",
+    "gain": 1.0
+   },
+   {
+    "synth": "hiss",
+    "dur": 0.5,
+    "f0": 1800,
+    "gain": 0.6
+   }
+  ],
+  "shield": [
+   {
+    "sample": "shield",
+    "gain": 1.1
+   },
+   {
+    "synth": "chime",
+    "f0": 520,
+    "dur": 0.5,
+    "gain": 0.45
+   }
+  ],
+  "mirror": [
+   {
+    "sample": "shield",
+    "gain": 0.9,
+    "rate": 1.3
+   },
+   {
+    "synth": "shatter",
+    "gain": 0.55
+   }
+  ],
+  "trap": [
+   {
+    "sample": "trap",
+    "gain": 1.4
+   },
+   {
+    "synth": "thud",
+    "f0": 240,
+    "gain": 0.8
+   },
+   {
+    "synth": "zap",
+    "f0": 1500,
+    "f1": 200,
+    "dur": 0.15,
+    "gain": 0.5
+   }
+  ],
+  "teleport": [
+   {
+    "sample": "teleport",
+    "gain": 1.0
+   },
+   {
+    "synth": "whoosh",
+    "from": 600,
+    "to": 6000,
+    "dur": 0.22,
+    "gain": 0.6
+   }
+  ],
+  "seal": [
+   {
+    "sample": "debuff",
+    "gain": 1.0
+   },
+   {
+    "synth": "boom",
+    "f0": 150,
+    "dur": 0.5,
+    "gain": 0.8
+   },
+   {
+    "synth": "chime",
+    "f0": 330,
+    "dur": 0.9,
+    "gain": 0.5
+   }
+  ],
+  "hook": [
+   {
+    "sample": "hook",
+    "gain": 1.2
+   },
+   {
+    "synth": "thud",
+    "f0": 200,
+    "gain": 0.8,
+    "delay": 0.15
+   }
+  ],
+  "time": [
+   {
+    "synth": "whoosh",
+    "from": 4000,
+    "to": 300,
+    "dur": 0.5,
+    "gain": 0.7
+   },
+   {
+    "synth": "chime",
+    "f0": 520,
+    "dur": 1.0,
+    "gain": 0.8
+   }
+  ],
+  "revive": [
+   {
+    "sample": "revive",
+    "gain": 1.0
+   },
+   {
+    "synth": "boom",
+    "f0": 95,
+    "dur": 0.9,
+    "gain": 0.8
+   },
+   {
+    "synth": "chime",
+    "f0": 660,
+    "dur": 1.1,
+    "gain": 0.7
+   }
+  ],
+  "wallup": [
+   {
+    "sample": "wall",
+    "rate": 2.0,
+    "gain": 1.6
+   },
+   {
+    "synth": "rumble",
+    "dur": 0.6,
+    "gain": 0.8
+   },
+   {
+    "synth": "thud",
+    "f0": 110,
+    "gain": 1.0
+   }
+  ]
+ },
+ "abilities": {
+  "B01": "slash",
+  "B02": "hit_heavy",
+  "B03": "projectile",
+  "B04": "dash",
+  "B05": "dash",
+  "B06": "shockwave",
+  "B07": "shield",
+  "B08": "shield",
+  "B09": "heal",
+  "B10": "evade",
+  "B11": "hook",
+  "B12": "crit",
+  "B13": "trap",
+  "B14": "buff",
+  "B15": "mark",
+  "B16": "mirror",
+  "B17": "smoke",
+  "B18": "mark",
+  "S01": "hit_heavy",
+  "S02": "teleport",
+  "S03": "trample",
+  "S04": "trample",
+  "S05": "teleport",
+  "S06": "holy",
+  "S07": "shield",
+  "S08": "heal",
+  "S09": "frost",
+  "S10": "shield",
+  "S11": "earthquake",
+  "S12": "wallup",
+  "S13": "seal",
+  "S14": "shield",
+  "S15": "teleport",
+  "S16": "crit",
+  "S17": "meteor",
+  "S18": "crit",
+  "S19": "time",
+  "S20": "revive",
+  "S21": "silence",
+  "S22": "buff",
+  "S23": "buff",
+  "S24": "shield",
+  "S25": "teleport"
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "pieces": {
+  "pawn": {
+   "tier": 1,
+   "hp": 220,
+   "dmg": 30,
+   "quota": 8,
+   "value": 1
+  },
+  "knight": {
+   "tier": 2,
+   "hp": 280,
+   "dmg": 36,
+   "quota": 4,
+   "value": 3
+  },
+  "bishop": {
+   "tier": 2,
+   "hp": 260,
+   "dmg": 34,
+   "quota": 4,
+   "value": 3
+  },
+  "rook": {
+   "tier": 2,
+   "hp": 320,
+   "dmg": 40,
+   "quota": 4,
+   "value": 5
+  },
+  "queen": {
+   "tier": 4,
+   "hp": 400,
+   "dmg": 45,
+   "quota": 3,
+   "value": 9
+  },
+  "king": {
+   "tier": 5,
+   "hp": 560,
+   "dmg": 35,
+   "quota": 1,
+   "value": 60
+  }
+ },
+ "elite": {
+  "hp": 40,
+  "dmg": 4,
+  "valueBonus": 1
+ },
+ "promotion": {
+  "points": [
+   4,
+   8,
+   14
+  ],
+  "hpGain": 30,
+  "bonusHp": 10,
+  "from": {
+   "pawn": [
+    "knight",
+    "bishop",
+    "rook"
+   ]
+  },
+  "tierII": [
+   "knight",
+   "bishop",
+   "rook"
+  ]
+ },
+ "points": {
+  "lastHit": 2,
+  "assist": 1,
+  "assistRatio": 0.5
+ },
+ "slots": {
+  "pawn": [
+   1,
+   0
+  ],
+  "tierII": [
+   2,
+   1
+  ],
+  "elite": [
+   3,
+   1
+  ],
+  "queen": [
+   3,
+   2
+  ],
+  "king": [
+   2,
+   1
+  ]
+ },
+ "variants": {
+  "black_knight": {
+   "type": "knight",
+   "name": "Black Knight",
+   "assets": {
+    "w": "black-knight-white",
+    "b": "black-knight-black"
+   }
+  },
+  "paladin": {
+   "type": "rook",
+   "name": "Paladin",
+   "assets": {
+    "w": "paladin-white",
+    "b": "paladin-black"
+   }
+  },
+  "frost_bishop": {
+   "type": "bishop",
+   "name": "Frost Bishop",
+   "assets": {
+    "w": "frost-bishop-white",
+    "b": "frost-bishop-black"
+   }
+  },
+  "war_queen": {
+   "type": "queen",
+   "name": "War Queen",
+   "assets": {
+    "w": "war-queen-white",
+    "b": "war-queen-black"
+   }
+  }
+ },
+ "formation": {
+  "default": [
+   "rook",
+   "knight",
+   "bishop",
+   "queen",
+   "king",
+   "bishop",
+   "knight",
+   "rook"
+  ]
+ },
+ "wall": {
+  "hp": 60
+ }
+}

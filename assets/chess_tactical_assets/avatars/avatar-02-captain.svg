@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Avatar Kapten Ksatria">
+  <title>Kapten Ksatria</title>
+  <defs><linearGradient id="av2-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6B7A8F"/><stop offset="1" stop-color="#1E2733"/></linearGradient>
+  <clipPath id="av2-c"><circle cx="64" cy="64" r="60"/></clipPath></defs>
+  <circle cx="64" cy="64" r="62" fill="url(#av2-bg)"/>
+  <g clip-path="url(#av2-c)"><path d="M14 128C16 100 40 94 64 94s48 6 50 34z" fill="#6B7A8F" stroke="#0008" stroke-width="2"/><ellipse cx="64" cy="66" rx="30" ry="34" fill="#D2A27B" stroke="#0006" stroke-width="2"/><circle cx="49" cy="63" r="3" fill="#2B2118"/><circle cx="79" cy="63" r="3" fill="#2B2118"/><path d="M42 56h14M72 56h14" stroke="#2B2118" stroke-width="2.5" stroke-linecap="round"/><path d="M56 82h16" stroke="#2B2118" stroke-width="3" stroke-linecap="round"/><path d="M58 30C52 10 72 2 88 14C76 14 72 20 72 30z" fill="#C0392B" stroke="#7E2219" stroke-width="2"/><path d="M33 54C33 22 95 22 95 54z" fill="#9AA7B8" stroke="#5C6773" stroke-width="3"/><path d="M31 47h66v9H31z" fill="#7E8A9A" stroke="#5C6773" stroke-width="3" stroke-linejoin="round"/><path d="M61 56h6v22h-6z" fill="#9AA7B8" stroke="#5C6773" stroke-width="2.5"/><path d="M33 56h8v24l-8-8zM95 56h-8v24l8-8z" fill="#9AA7B8" stroke="#5C6773" stroke-width="2.5" stroke-linejoin="round"/></g>
+  <circle cx="64" cy="64" r="61" fill="none" stroke="#D5B36A" stroke-width="3"/>
+</svg>

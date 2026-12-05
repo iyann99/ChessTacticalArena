@@ -1,0 +1,157 @@
+{
+ "damageTakenCap": 0.7,
+ "statuses": {
+  "guard": {
+   "kind": "buff",
+   "dispellable": true,
+   "stackRule": "refresh",
+   "clock": "opponent",
+   "mods": {
+    "damageTaken": -0.5,
+    "breakable": true
+   },
+   "icon": null
+  },
+  "barrier": {
+   "kind": "buff",
+   "dispellable": true,
+   "stackRule": "refresh",
+   "clock": "opponent",
+   "mods": {
+    "absorb": 0
+   },
+   "icon": null
+  },
+  "evade": {
+   "kind": "buff",
+   "dispellable": true,
+   "stackRule": "refresh",
+   "clock": "opponent",
+   "mods": {
+    "dodgeSingle": true
+   },
+   "icon": null
+  },
+  "smoke": {
+   "kind": "buff",
+   "dispellable": true,
+   "stackRule": "refresh",
+   "clock": "opponent",
+   "mods": {
+    "maxTargetRange": 1
+   },
+   "icon": null
+  },
+  "chill": {
+   "kind": "debuff",
+   "dispellable": true,
+   "stackRule": "refresh",
+   "clock": "opponent",
+   "mods": {
+    "maxMove": 1
+   },
+   "icon": null
+  },
+  "immobilize": {
+   "kind": "debuff",
+   "dispellable": true,
+   "stackRule": "refresh",
+   "clock": "opponent",
+   "mods": {
+    "blocksMove": true
+   },
+   "icon": null
+  },
+  "wither": {
+   "kind": "debuff",
+   "dispellable": true,
+   "stackRule": "refresh",
+   "clock": "opponent",
+   "mods": {
+    "blocksHeal": true
+   },
+   "icon": null
+  },
+  "silence": {
+   "kind": "debuff",
+   "dispellable": true,
+   "stackRule": "refresh",
+   "clock": "opponent",
+   "mods": {
+    "blocksSpecial": true
+   },
+   "icon": null
+  },
+  "mark": {
+   "kind": "debuff",
+   "dispellable": true,
+   "stackRule": "refresh",
+   "clock": "opponent",
+   "mods": {
+    "damageTaken": 0.25
+   },
+   "icon": null
+  },
+  "command": {
+   "kind": "buff",
+   "dispellable": true,
+   "stackRule": "refresh",
+   "clock": "opponent",
+   "mods": {
+    "damageDealt": 0.25
+   },
+   "icon": "buff"
+  },
+  "fortress": {
+   "kind": "buff",
+   "dispellable": true,
+   "stackRule": "refresh",
+   "clock": "opponent",
+   "mods": {
+    "damageTaken": -0.4,
+    "breakable": true
+   },
+   "icon": "buff"
+  },
+  "redirect": {
+   "kind": "buff",
+   "dispellable": true,
+   "stackRule": "refresh",
+   "clock": "opponent",
+   "mods": {
+    "redirectShare": 0.5
+   },
+   "icon": null
+  },
+  "mirror": {
+   "kind": "buff",
+   "dispellable": true,
+   "stackRule": "refresh",
+   "clock": "opponent",
+   "mods": {
+    "reflectProjectile": true
+   },
+   "icon": "redirect"
+  },
+  "immune": {
+   "kind": "buff",
+   "dispellable": true,
+   "stackRule": "refresh",
+   "clock": "opponent",
+   "mods": {
+    "debuffImmune": true
+   },
+   "icon": "buff"
+  },
+  "resolve": {
+   "kind": "buff",
+   "dispellable": true,
+   "stackRule": "refresh",
+   "clock": "opponent",
+   "mods": {
+    "damageTaken": -0.5
+   },
+   "icon": "guard"
+  }
+ }
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Avatar Pemburu Tanduk">
+  <title>Pemburu Tanduk</title>
+  <defs><linearGradient id="av5-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9B4A2E"/><stop offset="1" stop-color="#33170E"/></linearGradient>
+  <clipPath id="av5-c"><circle cx="64" cy="64" r="60"/></clipPath></defs>
+  <circle cx="64" cy="64" r="62" fill="url(#av5-bg)"/>
+  <g clip-path="url(#av5-c)"><path d="M14 128C16 100 40 94 64 94s48 6 50 34z" fill="#9B4A2E" stroke="#0008" stroke-width="2"/><ellipse cx="64" cy="66" rx="30" ry="34" fill="#C99468" stroke="#0006" stroke-width="2"/><path d="M42 58l12 4M86 58l-12 4" stroke="#2B2118" stroke-width="3.5" stroke-linecap="round"/><circle cx="50" cy="65" r="2.8" fill="#2B2118"/><circle cx="78" cy="65" r="2.8" fill="#2B2118"/><path d="M54 82q10 2 20-6" fill="none" stroke="#2B2118" stroke-width="3" stroke-linecap="round"/><path d="M36 54C14 56 6 34 17 12C24 30 34 38 46 42z" fill="#E8DCC0" stroke="#9A8F73" stroke-width="2.5" stroke-linejoin="round"/><path d="M92 54C114 56 122 34 111 12C104 30 94 38 82 42z" fill="#E8DCC0" stroke="#9A8F73" stroke-width="2.5" stroke-linejoin="round"/><path d="M33 52C33 22 95 22 95 52z" fill="#6E6F78" stroke="#44454C" stroke-width="3"/><path d="M31 46h66v9H31z" fill="#55565E" stroke="#44454C" stroke-width="3" stroke-linejoin="round"/></g>
+  <circle cx="64" cy="64" r="61" fill="none" stroke="#D5B36A" stroke-width="3"/>
+</svg>

@@ -1,0 +1,60 @@
+{
+  "default": "classic",
+  "playfield": {
+    "boardViewBox": 1120,
+    "x": 72,
+    "y": 72,
+    "cell": 122,
+    "size": 976
+  },
+  "skins": [
+    {
+      "id": "classic",
+      "name": "Classic Ivory & Slate",
+      "board": "skins/classic/board.svg",
+      "light": "skins/classic/tiles/light.svg",
+      "dark": "skins/classic/tiles/dark.svg",
+      "colors": {
+        "light": "#D8C7A1",
+        "dark": "#596579",
+        "frame": "#D8C18C"
+      }
+    },
+    {
+      "id": "frost",
+      "name": "Frost Marble",
+      "board": "skins/frost/board.svg",
+      "light": "skins/frost/tiles/light.svg",
+      "dark": "skins/frost/tiles/dark.svg",
+      "colors": {
+        "light": "#DCE8F0",
+        "dark": "#6F8FA8",
+        "frame": "#E3F1FA"
+      }
+    },
+    {
+      "id": "obsidian",
+      "name": "Obsidian Night",
+      "board": "skins/obsidian/board.svg",
+      "light": "skins/obsidian/tiles/light.svg",
+      "dark": "skins/obsidian/tiles/dark.svg",
+      "colors": {
+        "light": "#4B505E",
+        "dark": "#24272F",
+        "frame": "#E3B96A"
+      }
+    },
+    {
+      "id": "sandstone",
+      "name": "Desert Sandstone",
+      "board": "skins/sandstone/board.svg",
+      "light": "skins/sandstone/tiles/light.svg",
+      "dark": "skins/sandstone/tiles/dark.svg",
+      "colors": {
+        "light": "#E6D3A8",
+        "dark": "#A9825A",
+        "frame": "#E0B070"
+      }
+    }
+  ]
+}
